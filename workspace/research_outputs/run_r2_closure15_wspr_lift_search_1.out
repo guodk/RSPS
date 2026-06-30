@@ -1,0 +1,63 @@
+wspr_rows 20480 lift_rows 24576
+WSPR_START norm_b7299 initial (-1.6627488541521878, ('k4', (Fraction(5, 8), Fraction(11, 16)), (1, 1, 1, 1, 1, 1, 3)))
+epoch 0 current (-0.544979357891274, ('k2', (Fraction(7, 16), Fraction(1, 2)), (1, 1, 0, 1, 1, 0, 3))) best -0.544979357891274 ('k2', (Fraction(7, 16), Fraction(1, 2)), (1, 1, 0, 1, 1, 0, 3)) x [0.29354329481749064, 0.001, 0.001, 1e-08]
+epoch 25 current (-0.6388434172213049, ('k2', (Fraction(7, 16), Fraction(1, 2)), (1, 1, 1, 1, 1, 1, 3))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.4255813791521259, 0.14703281689509023, 0.001, 1e-08]
+epoch 50 current (-0.49693279433325793, ('k4', (Fraction(5, 8), Fraction(11, 16)), (1, 1, 1, 1, 1, 1, 4))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.0788441455014931, 0.042068614108615135, 0.001, 1e-08]
+epoch 75 current (-0.5286225708598242, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.17593251659432943, 0.0024035602632302847, 0.005913608280519173]
+epoch 100 current (-0.4831127495792666, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 1))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.04253189343284635, 0.011874065914196898, 0.001352292941349825, 1e-08]
+epoch 125 current (-0.5733949766242162, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 1))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.09598737856008553, 0.043873892907113674, 0.1219477021620772, 1e-08]
+epoch 150 current (-0.4928013131284134, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.006111978416646086, 0.06601120065807181, 0.001, 1e-08]
+epoch 175 current (-0.4899403244375834, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.05755164352387273, 0.001, 1e-08]
+WSPR_BEST norm_b7299 -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) [0.001, 0.001, 0.001, 1e-08]
+norm_b7299_wspr_den1000 x (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1))
+norm_b7299_wspr_den1000 quartic_hurwitz (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1), Fraction(-999, 1000000), Fraction(-999, 1000000000)) False
+norm_b7299_wspr_den1000 wspr_frequency None
+norm_b7299_wspr_den1000000 x (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1))
+norm_b7299_wspr_den1000000 quartic_hurwitz (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1), Fraction(-999, 1000000), Fraction(-999, 1000000000)) False
+norm_b7299_wspr_den1000000 wspr_frequency None
+norm_b7299_wspr_den1000000000 x (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 100000000))
+norm_b7299_wspr_den1000000000 quartic_hurwitz (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 100000000), Fraction(-999, 1000000), Fraction(-99900001, 100000000000000)) False
+norm_b7299_wspr_den1000000000 wspr_frequency None
+WSPR_START norm_b001 initial (-1.6627427267149173, ('k4', (Fraction(5, 8), Fraction(11, 16)), (1, 1, 1, 1, 1, 1, 3)))
+epoch 0 current (-0.49905660305559024, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 1))) best -0.49905660305559024 ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 1)) x [0.06975514579307482, 0.055744476667576585, 0.001, 1e-08]
+epoch 25 current (-0.47369238420052284, ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.001, 0.001, 1e-08]
+epoch 50 current (-0.5257844707582378, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.18016804053961066, 0.001, 1e-08]
+epoch 75 current (-0.5477467870737374, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.14005230253689419, 0.05470058771020604, 1e-08]
+epoch 100 current (-0.47369238420052284, ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.001, 0.001, 1e-08]
+epoch 125 current (-0.5081832305122936, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.1199573539003127, 0.001, 1e-08]
+epoch 150 current (-0.5338499252752854, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.023473120334547345, 0.08687135171349791, 1e-08]
+epoch 175 current (-0.602557088132022, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.16144509739837803, 0.13209969463302468, 1e-08]
+WSPR_BEST norm_b001 -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) [0.001, 0.001, 0.001, 1e-08]
+norm_b001_wspr_den1000 x (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1))
+norm_b001_wspr_den1000 quartic_hurwitz (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1), Fraction(-999, 1000000), Fraction(-999, 1000000000)) False
+norm_b001_wspr_den1000 wspr_frequency None
+norm_b001_wspr_den1000000 x (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1))
+norm_b001_wspr_den1000000 quartic_hurwitz (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1), Fraction(-999, 1000000), Fraction(-999, 1000000000)) False
+norm_b001_wspr_den1000000 wspr_frequency None
+norm_b001_wspr_den1000000000 x (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 100000000))
+norm_b001_wspr_den1000000000 quartic_hurwitz (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 100000000), Fraction(-999, 1000000), Fraction(-99900001, 100000000000000)) False
+norm_b001_wspr_den1000000000 wspr_frequency None
+WSPR_START norm_search3 initial (-3.467545989582389, ('k4', (Fraction(5, 8), Fraction(11, 16)), (1, 1, 1, 1, 1, 1, 2)))
+epoch 0 current (-0.47967383153064874, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 1))) best -0.47967383153064874 ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 1)) x [0.006907624845655961, 0.0195021248250911, 0.001, 1e-08]
+epoch 25 current (-0.5684948500027999, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.07348508348515513, 0.11879123867249193, 1e-08]
+epoch 50 current (-0.47369238420052284, ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.001, 0.001, 1e-08]
+epoch 75 current (-0.5030787110220307, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.10249570806298396, 0.001, 1e-08]
+epoch 100 current (-0.6226584228970378, ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.13432490747684234, 0.21393073056369952, 0.11648689311720094, 1e-08]
+epoch 125 current (-0.6038329172338831, ('k4', (Fraction(5, 8), Fraction(11, 16)), (1, 1, 1, 1, 1, 1, 3))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.22269823793616433, 0.018039682704195422, 0.13849619660823495, 1e-08]
+epoch 150 current (-0.5310675970860408, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.15778608595956442, 0.01985059689278015, 1e-08]
+epoch 175 current (-0.5275138355008206, ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.08022118753072922, 0.15334119047219885, 0.001, 1e-08]
+WSPR_BEST norm_search3 -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) [0.001, 0.001, 0.001, 1e-08]
+norm_search3_wspr_den1000 x (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1))
+norm_search3_wspr_den1000 quartic_hurwitz (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1), Fraction(-999, 1000000), Fraction(-999, 1000000000)) False
+norm_search3_wspr_den1000 wspr_frequency None
+norm_search3_wspr_den1000000 x (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1))
+norm_search3_wspr_den1000000 quartic_hurwitz (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(0, 1), Fraction(-999, 1000000), Fraction(-999, 1000000000)) False
+norm_search3_wspr_den1000000 wspr_frequency None
+norm_search3_wspr_den1000000000 x (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 100000000))
+norm_search3_wspr_den1000000000 quartic_hurwitz (Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 1000), Fraction(1, 100000000), Fraction(-999, 1000000), Fraction(-99900001, 100000000000000)) False
+norm_search3_wspr_den1000000000 wspr_frequency None
+WSPR_START pilot initial (-3.2590440994333476, ('k2', (Fraction(7, 16), Fraction(1, 2)), (1, 1, 1, 1, 1, 1, 3)))
+epoch 0 current (-0.5087787758684653, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.5087787758684653 ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2)) x [0.001, 0.0861077693360047, 0.017722168053155744, 1e-08]
+epoch 25 current (-0.5027694443823792, ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.01939943581817439, 0.004588357549307972, 0.04258791332943844, 1e-08]
+epoch 50 current (-0.5072401293749759, ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.06011987024146082, 0.04399047660158747, 0.02211265331429349, 1e-08]
+epoch 75 current (-0.5792146597158836, ('k4', (Fraction(11, 16), Fraction(3, 4)), (1, 1, 1, 1, 1, 1, 2))) best -0.47369238420052284 ('k4', (Fraction(11, 16), Fraction(3, 4)), (0, 1, 1, 1, 1, 1, 1)) x [0.001, 0.36294313589964444, 0.001, 1e-08]

@@ -1,0 +1,24 @@
+{
+  "classification": "local-non-terminal-exact-matrix-lp",
+  "created_utc": "2026-06-15T11:05:00Z",
+  "purpose": "Run a stronger exact fixed-projection LP/projection search on the compact SD14 shard001 transition active-face matrix.",
+  "scope": "limit=8 transition band [4041/8192,4043/8192] only",
+  "input_sidecar": "inputs/core_band_transition_active_face_barrier_l8.sidecar.jsonl",
+  "input_sidecar_sha256": "07578a015afb06eb6d4607347e102612d44467ea0bbed0c05fe21505dec5cbb8",
+  "mode": "fixed_projection",
+  "variables": ["p1", "p2", "p3", "p4", "p5", "t"],
+  "bounds": {
+    "lower": "1/1000000",
+    "p1_to_p4_upper": "20000",
+    "p5_upper": "10",
+    "t_lower": "0",
+    "t_upper": "disabled_by_default"
+  },
+  "default_runner": "tools/run_exact_matrix_lp.py",
+  "verifier": "tools/verify_exact_matrix_certificate.py",
+  "default_outputs": [
+    "research_outputs/exact_matrix_lp_fixed_projection_report.md",
+    "research_outputs/exact_matrix_lp_fixed_projection_certificate.json"
+  ],
+  "nonterminal_warning": "A feasible candidate is only a frozen-matrix candidate p_star for later full positivity certification. No output of this bundle proves the original interval-family theorem."
+}

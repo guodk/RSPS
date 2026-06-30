@@ -1,0 +1,184 @@
+# Computation Packet
+
+Classification: `local-finite-computation-packet`.
+
+This packet processes rank-386 taxonomy-seed SD13 shard `sd13-006` only. It is not a proof, not global alpha-exterior closure, not global `BND_(2,4)` closure, not off-chart closure, not a counterexample, and not branch exhaustion.
+
+## Scope
+
+```text
+packet_id: routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd13_shard_6_batch_server
+shard_id: sd13-006
+partial_smoke: 0
+processed_line_range: 10000001-11644348
+input_count: 1644348
+expected_count: 1644348
+selected_mode: filter
+workers: 120
+chunksize: 32
+elapsed_seconds: 2187.02
+```
+
+## Shard Reconstruction
+
+```text
+source_file_sha256: 3b4d39b2bb0c105b04b793303c4977ee946a9f9261cd98c0a2432ca62818cc17
+source_file_hash_elapsed_seconds: 0.805
+source_sd12_digest_from_rank380: fd63d9036723f44a12e698bd95b4376398166eb5736dcbb17fc179c15a0d5628
+total_sd13_count_from_manifest: 11644348
+total_sd13_digest_from_manifest: 5d3c2e6b1f469a84dc1ddd2017eb1ed832fb23320942c47bbae707dd14545fb1
+assigned_shard_digest_expected: 5b66a0ae60196fc2d9cdfbaeacd2b3203fe3e8b7e9fb791b4d15eb6f55a85f94
+assigned_shard_digest_reconstructed: 5b66a0ae60196fc2d9cdfbaeacd2b3203fe3e8b7e9fb791b4d15eb6f55a85f94
+assigned_shard_digest_confirmed: 1
+```
+
+## Outcomes
+
+```text
+S_23_selected_empty: 0
+S_15_selected_empty: 0
+Hurwitz_empty: 108251
+subdivided: 1536097
+still_pending: 0
+new_SD14_children_expected: 12185536
+new_SD14_children_pending: 12185536
+status_table_digest_sha256: 7aab82af925b20ae3b7858001113b35dfcbd07b6a84f32249b13ed89391165e0
+empty_status_digest_sha256: e56312be6249a2fe5431a07c173dc12cd11db1f74381078755ee06ef2d6c4464
+subdivided_status_digest_sha256: 86bfd7c5d8b0a9b393b355a9b56d9938ef47c0928da78ab2def264927d1a5f4c
+aggregate_new_SD14_digest_sha256: d1d2187825c22e8d2ab86ac416a4c40b7ef3ed0c306c772e1ed7c1e5efec030d
+status_run_ledger_digest_sha256: 4e6dba507b145df5b951c685882a324c101e6bd15f063363cbadb9427d61a892
+status_run_ledger_rows: 31015
+rows_jsonl: not_written
+```
+
+Input family counts:
+
+```json
+{
+  "AX_125__StrictStrictLoLoStrict": 1089344,
+  "AX_13__StrictLoStrictLoLo": 22672,
+  "AX_234__LoStrictStrictStrictLo": 530176,
+  "AX_2__LoStrictLoLoLo": 224,
+  "AX_5__LoLoLoLoStrict": 1932
+}
+```
+
+Expected family counts from manifest:
+
+```json
+{
+  "AX_125__StrictStrictLoLoStrict": 1089344,
+  "AX_13__StrictLoStrictLoLo": 22672,
+  "AX_234__LoStrictStrictStrictLo": 530176,
+  "AX_2__LoStrictLoLoLo": 224,
+  "AX_5__LoLoLoLoStrict": 1932
+}
+```
+
+Accepted row counts:
+
+```json
+{
+  "k2_Delta4": 108251
+}
+```
+
+Exact row checks:
+
+```json
+{
+  "k2_Delta4": 108251
+}
+```
+
+Filter candidates sent to exact replay:
+
+```json
+{
+  "k2_Delta4": 108251
+}
+```
+
+Status run ledger first rows:
+
+```text
+10000001-10000018 subdivided
+10000019-10000024 Hurwitz_empty
+10000025-10000026 subdivided
+10000027-10000032 Hurwitz_empty
+10000033-10000038 subdivided
+10000039-10000040 Hurwitz_empty
+10000041-10000043 subdivided
+10000044-10000044 Hurwitz_empty
+10000045-10000046 subdivided
+10000047-10000064 Hurwitz_empty
+10000065-10000080 subdivided
+10000081-10000096 Hurwitz_empty
+```
+
+Upper-bound samples:
+
+```json
+{
+  "k2_Delta4": {
+    "degree": [
+      4,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0
+    ],
+    "global_line": 10000019,
+    "upper": "-364913806125222233197050601622612323106700064323212074328849721665164508705974194683008447418609454760584715550902349513040918054147522220208876807591866370251092691948792313888078879160162005496994590856672252942437015951119243524374005651116044656903657461742750192444548611349269042114955709526789791117398739417473244415614302127770153356862576946766844336554111883877941204161488101593/2026932619383061189840758596939614319542250817884728578722744399484368532548771340720121226181177046923591078717972939496971064901005178233105461381830478484717520756512007527061613169152356929131604008242017466283255628360378544326517712067875517426068536569266674454101112941464218115338820069084000897437412735122131687678383691791824153201458075313411051647538298880000000000000000000000",
+    "upper_index": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
+```
+
+First input SD13 line:
+
+```text
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000000_h5N000101__SD8__h1N0000010_h2N0000000_h5N0001011__SD9__h1N00000101_h2N00000001_h5N00010110__SD10__h1N000001010_h2N000000011_h5N000101101__SD11__h1N0000010101_h2N0000000110_h5N0001011010__SD12__h1N00000101010_h2N00000001100_h5N00010110100__SD13__h1N000001010100_h2N000000011000_h5N000101101000 | h1:q=[21/2048,85/8192]; h2:q=[3/1024,25/8192]; h5:q=[45/1024,361/8192]
+```
+
+Last input SD13 line:
+
+```text
+AX_2__LoStrictLoLoLo__SD1__h2N__SD2__h2N0__SD3__h2N00__SD4__h2N000__SD5__h2N0000__SD6__h2N000011__SD8__h2N0000110__SD9__h2N00001101__SD10__h2N000011011__SD11__h2N0000110111__SD12__h2N00001101111__SD13__h2N000011011111 | h2:q=[223/8192,7/256]
+```
+
+First new SD14 line:
+
+```text
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000000_h5N000101__SD8__h1N0000010_h2N0000000_h5N0001011__SD9__h1N00000101_h2N00000001_h5N00010110__SD10__h1N000001010_h2N000000011_h5N000101101__SD11__h1N0000010101_h2N0000000110_h5N0001011010__SD12__h1N00000101010_h2N00000001100_h5N00010110100__SD13__h1N000001010100_h2N000000011000_h5N000101101000__SD14__h1N0000010101000_h2N0000000110000_h5N0001011010000 | h1:q=[21/2048,169/16384]; h2:q=[3/1024,49/16384]; h5:q=[45/1024,721/16384]
+```
+
+Last new SD14 line:
+
+```text
+AX_2__LoStrictLoLoLo__SD1__h2N__SD2__h2N0__SD3__h2N00__SD4__h2N000__SD5__h2N0000__SD6__h2N000011__SD8__h2N0000110__SD9__h2N00001101__SD10__h2N000011011__SD11__h2N0000110111__SD12__h2N00001101111__SD13__h2N000011011111__SD14__h2N0000110111111 | h2:q=[447/16384,7/256]
+```
+
+## Conclusion Mapping
+
+```text
+DECLARED_RANK386_SD13_SHARD_SD13_006_PROCESSED=1644348
+S_23_SELECTED_EMPTY=0
+S_15_SELECTED_EMPTY=0
+HURWITZ_EMPTY=108251
+SUBDIVIDED=1536097
+NEW_SD14_RESTARTABLE_CHILDREN=12185536
+DECLARED_SD13_PENDING_AFTER_REPLACEMENT=0
+```
+
+ALPHA_SD13_SHARD6_DONE

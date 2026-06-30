@@ -1,0 +1,275 @@
+{
+  "workspace": "/home/gdk/guodk/RSPR/workspace",
+  "generated_at_utc": "2026-06-15T11:14:40.042052+00:00",
+  "channels": {
+    "branch_states": {
+      "count": 69,
+      "latest": [
+        {
+          "channel": "branch_states",
+          "head": [
+            "# Alpha SD14 Transition Face-Matrix Dual Probe",
+            "classification: exploratory-diagnostic-not-proof-evidence",
+            "This diagnostic reads the active-face barrier sidecar and searches for an exact finite-support Farkas dual for the frozen face matrix. It does not recompute Bernstein cuts and does not prove the original RSPR statement. A found certificate only concerns the declared frozen matrix, template, and coefficient bounds; failure to find one is not a feasibility theorem."
+          ],
+          "kind": "transition_face_matrix_dual_affine_smoke_20260615",
+          "source_path": "server_bundles/rspr_alpha_sd14_shard001_active_endpoint_synthesis_20260615/research_outputs/core_band_transition_face_matrix_dual_probe_affine_smoke_l8.md",
+          "summary": "# Alpha SD14 Transition Face-Matrix Dual Probe classification: exploratory-diagnostic-not-proof-evidence This diagnostic reads the active-face barrier sidecar and searches for an exact finite-support Farkas dual for the frozen face matri...",
+          "timestamp_utc": "2026-06-15T10:53:29.264415+00:00"
+        },
+        {
+          "channel": "branch_states",
+          "head": [
+            "# RSPR 5th-Order Interval Family Status",
+            "Current target: `problem_5th_interval_family.md`.",
+            "## Latest Orchestrator Update"
+          ],
+          "kind": "status_transition_face_matrix_dual_20260615",
+          "source_path": "STATUS.md",
+          "summary": "# RSPR 5th-Order Interval Family Status Current target: `problem_5th_interval_family.md`. ## Latest Orchestrator Update - 2026-06-15: Added a pure-Python exact-rational face-matrix dual probe on top of the new transition active-face side...",
+          "timestamp_utc": "2026-06-15T10:53:35.363748+00:00"
+        },
+        {
+          "channel": "branch_states",
+          "head": [
+            "# Transition Piecewise Chart Bridge Plan",
+            "## Scope And Classification",
+            "Classification: `restartable-bridge-plan`, non-terminal."
+          ],
+          "kind": "sketch_transition_piecewise_chart_bridge_20260615",
+          "source_path": "sketch/transition_piecewise_chart_bridge_plan_1.md",
+          "summary": "# Transition Piecewise Chart Bridge Plan ## Scope And Classification Classification: `restartable-bridge-plan`, non-terminal. This plan addresses the isolated SD14 shard001 transition band ```text B = [4041/8192,4043/8192] ``` in the alp...",
+          "timestamp_utc": "2026-06-15T11:00:05.478635+00:00"
+        },
+        {
+          "channel": "branch_states",
+          "head": [
+            "# SD14 Transition Exact Matrix LP Bundle",
+            "This is a small standalone computation bundle, not proof evidence.",
+            "It uses only the compact active-face sidecar"
+          ],
+          "kind": "server_bundle_transition_exact_matrix_lp_20260615",
+          "source_path": "server_bundles/rspr_alpha_sd14_transition_exact_matrix_lp_bundle_20260615/README.md",
+          "summary": "# SD14 Transition Exact Matrix LP Bundle This is a small standalone computation bundle, not proof evidence. It uses only the compact active-face sidecar ```text inputs/core_band_transition_active_face_barrier_l8.sidecar.jsonl ``` to run...",
+          "timestamp_utc": "2026-06-15T11:13:24.389495+00:00"
+        },
+        {
+          "channel": "branch_states",
+          "head": [
+            "# RSPR 5th-Order Interval Family Status",
+            "Current target: `problem_5th_interval_family.md`.",
+            "## Latest Orchestrator Update"
+          ],
+          "kind": "status_transition_exact_matrix_lp_bundle_20260615",
+          "source_path": "STATUS.md",
+          "summary": "# RSPR 5th-Order Interval Family Status Current target: `problem_5th_interval_family.md`. ## Latest Orchestrator Update - 2026-06-15: Implemented the Computation Auditor recommended next artifact as a tiny standalone exact matrix LP bund...",
+          "timestamp_utc": "2026-06-15T11:14:33.141435+00:00"
+        }
+      ],
+      "path": "memory/branch_states.jsonl"
+    },
+    "failed_paths": {
+      "count": 12,
+      "latest": [
+        {
+          "channel": "failed_paths",
+          "head": [
+            "# R2 Frequency-Tail Recurrence Or Escape Bridge Plan",
+            "## Scope",
+            "Classification: `structural-bridge-plan`."
+          ],
+          "kind": "sketch",
+          "source_path": "sketch/r2_frequency_tail_recursion_bridge_plan_1.md",
+          "summary": "# R2 Frequency-Tail Recurrence Or Escape Bridge Plan ## Scope Classification: `structural-bridge-plan`. This is a Sketcher-owned computation/proof-plan bridge for the local R2 q2-side1 frequency-tail blocker. It is not proof text, not a...",
+          "timestamp_utc": "2026-06-13T18:03:42.730244+00:00"
+        },
+        {
+          "channel": "failed_paths",
+          "head": [
+            "# Brainstorm Routes",
+            "## Constraint",
+            "`bypass-current-dag`, `construction-first`, and `max-verifiability`."
+          ],
+          "kind": "brainstorm",
+          "source_path": "routes/brainstorm_r2_tail_structural_escape_1.md",
+          "summary": "# Brainstorm Routes ## Constraint `bypass-current-dag`, `construction-first`, and `max-verifiability`. Additional local constraint: another same-style `q2` side-1 high-side bisection is forbidden as the default route. The computation art...",
+          "timestamp_utc": "2026-06-13T18:21:03.266706+00:00"
+        },
+        {
+          "channel": "failed_paths",
+          "head": [
+            "# Regulator Decision",
+            "## Inputs Read",
+            "- Problem: NOT READ. Current target inferred from `STATUS.md` is `/home/gdk/guodk/RSPR/workspace/problem_5th_interval_family.md`."
+          ],
+          "kind": "regulator",
+          "source_path": "routes/regulator_after_r2_closure17_q1_shard_140_closure_1.md",
+          "summary": "# Regulator Decision ## Inputs Read - Problem: NOT READ. Current target inferred from `STATUS.md` is `/home/gdk/guodk/RSPR/workspace/problem_5th_interval_family.md`. - Status: `/home/gdk/guodk/RSPR/workspace/STATUS.md` - Failed artifact:...",
+          "timestamp_utc": "2026-06-14T04:46:48.778161+00:00"
+        },
+        {
+          "channel": "failed_paths",
+          "head": [
+            "# Route Synthesis",
+            "Classification: `restartable-branch-queue`.",
+            "This synthesis prunes stale queue-44 items after the local finite R2"
+          ],
+          "kind": "synthesis",
+          "source_path": "routes/synthesis_after_r2_closure17_q1_shard_140_closure_1.md",
+          "summary": "# Route Synthesis Classification: `restartable-branch-queue`. This synthesis prunes stale queue-44 items after the local finite R2 closure-17 q1-shard audit chain. It does not prove the target, verify mathematics, edit `STATUS.md`, edit...",
+          "timestamp_utc": "2026-06-14T04:52:56.621175+00:00"
+        },
+        {
+          "channel": "failed_paths",
+          "head": [
+            "# Route Synthesis",
+            "## Inputs Read",
+            "- `/home/gdk/guodk/InformalCodex/InformalProver/prompts/synthesis.md`"
+          ],
+          "kind": "synthesis_transition_certificate_format_20260615",
+          "source_path": "routes/synthesis_transition_certificate_format_1.md",
+          "summary": "# Route Synthesis ## Inputs Read - `/home/gdk/guodk/InformalCodex/InformalProver/prompts/synthesis.md` - `/home/gdk/guodk/RSPR/workspace/problem_5th_interval_family.md` - `/home/gdk/guodk/RSPR/workspace/STATUS.md` - `/home/gdk/guodk/RSPR...",
+          "timestamp_utc": "2026-06-15T10:30:28.747589+00:00"
+        }
+      ],
+      "path": "memory/failed_paths.jsonl"
+    },
+    "presentation": {
+      "count": 14,
+      "latest": [
+        {
+          "channel": "presentation",
+          "head": [
+            "\\documentclass[11pt]{article}",
+            "\\usepackage{klmm}",
+            "\\usepackage{amsmath,amssymb,amsthm}"
+          ],
+          "kind": "progress_note_beginner_en",
+          "source_path": "writer/progress_note_beginner_en.tex",
+          "summary": "\\documentclass[11pt]{article} \\usepackage{klmm} \\usepackage{amsmath,amssymb,amsthm} \\usepackage{booktabs} \\usepackage{geometry} \\geometry{margin=1.1in} \\raggedbottom \\theoremstyle{definition} \\newtheorem*{progressstatement}{Progress stat...",
+          "timestamp_utc": "2026-06-14T15:17:45.081991+00:00"
+        },
+        {
+          "channel": "presentation",
+          "head": [
+            "%PDF-1.5",
+            "%����",
+            "53 0 obj"
+          ],
+          "kind": "progress_pdf_beginner",
+          "source_path": "well-written-progress-beginner.pdf",
+          "summary": "%PDF-1.5 %���� 53 0 obj << /Length 2978 /Filter /FlateDecode >> stream x��[K��6\u0012�ϯ��S1\u0019<\b����VR�w\u0013'��=7�\u0007��F�P�BR�ȯO\u0003 �5���(c�jO\u0002�\u0006�h4��\u0001\"޵G�_|}u��k)=J�Ի�xq\u001a2/\u0016i\u0018�P_{��7��2`���g��ɺ���z��?d�V����[۠�mV\u0015�AS]]\u0006�J�M��D���U�a��2e��v� �������...",
+          "timestamp_utc": "2026-06-14T15:17:45.142562+00:00"
+        },
+        {
+          "channel": "presentation",
+          "head": [
+            "%PDF-1.5",
+            "%����",
+            "53 0 obj"
+          ],
+          "kind": "current_progress_pdf",
+          "source_path": "well-written-progress.pdf",
+          "summary": "%PDF-1.5 %���� 53 0 obj << /Length 2978 /Filter /FlateDecode >> stream x��[K��6\u0012�ϯ��S1\u0019<\b����VR�w\u0013'��=7�\u0007��F�P�BR�ȯO\u0003 �5���(c�jO\u0002�\u0006�h4��\u0001\"޵G�_|}u��k)=J�Ի�xq\u001a2/\u0016i\u0018�P_{��7��2`���g��ɺ���z��?d�V����[۠�mV\u0015�AS]]\u0006�J�M��D���U�a��2e��v� �������...",
+          "timestamp_utc": "2026-06-14T15:17:45.202452+00:00"
+        },
+        {
+          "channel": "presentation",
+          "head": [
+            "\\documentclass[11pt]{article}",
+            "\\usepackage{klmm}",
+            "\\usepackage{amsmath,amssymb,amsthm}"
+          ],
+          "kind": "writer",
+          "source_path": "writer/progress_note_beginner_en.tex",
+          "summary": "\\documentclass[11pt]{article} \\usepackage{klmm} \\usepackage{amsmath,amssymb,amsthm} \\usepackage{booktabs} \\usepackage{geometry} \\geometry{margin=1.1in} \\raggedbottom \\theoremstyle{definition} \\newtheorem*{progressstatement}{Progress stat...",
+          "timestamp_utc": "2026-06-14T15:17:45.325520+00:00"
+        },
+        {
+          "channel": "presentation",
+          "head": [
+            "%PDF-1.5",
+            "%����",
+            "53 0 obj"
+          ],
+          "kind": "writer",
+          "source_path": "well-written-progress-beginner.pdf",
+          "summary": "%PDF-1.5 %���� 53 0 obj << /Length 2978 /Filter /FlateDecode >> stream x��[K��6\u0012�ϯ��S1\u0019<\b����VR�w\u0013'��=7�\u0007��F�P�BR�ȯO\u0003 �5���(c�jO\u0002�\u0006�h4��\u0001\"޵G�_|}u��k)=J�Ի�xq\u001a2/\u0016i\u0018�P_{��7��2`���g��ɺ���z��?d�V����[۠�mV\u0015�AS]]\u0006�J�M��D���U�a��2e��v� �������...",
+          "timestamp_utc": "2026-06-14T15:17:45.327919+00:00"
+        }
+      ],
+      "path": "memory/presentation.jsonl"
+    },
+    "source_findings": {
+      "count": 0,
+      "latest": [],
+      "path": "memory/source_findings.jsonl"
+    },
+    "verification_reports": {
+      "count": 23,
+      "latest": [
+        {
+          "channel": "verification_reports",
+          "head": [
+            "# Computation Audit",
+            "## Inputs Read",
+            "- `/home/gdk/guodk/InformalCodex/InformalProver/prompts/computation_auditor.md`"
+          ],
+          "kind": "computation_audit",
+          "source_path": "routes/routh_bnd24_alpha_exterior_strict_sd14_shard_002_batch_1.md",
+          "summary": "# Computation Audit ## Inputs Read - `/home/gdk/guodk/InformalCodex/InformalProver/prompts/computation_auditor.md` - `/home/gdk/guodk/RSPR/workspace/memory.md`: ABSENT - `/home/gdk/guodk/InformalCodex/InformalProver/memory.md` - `/home/g...",
+          "timestamp_utc": "2026-06-14T18:34:20.815562+00:00"
+        },
+        {
+          "channel": "verification_reports",
+          "head": [
+            "# Computation Audit",
+            "## Inputs Read",
+            "- `/home/gdk/guodk/InformalCodex/InformalProver/prompts/computation_auditor.md`"
+          ],
+          "kind": "computation_audit_transition_fixed_spine_20260615",
+          "source_path": "routes/transition_fixed_spine_exact_certificate_1.md",
+          "summary": "# Computation Audit ## Inputs Read - `/home/gdk/guodk/InformalCodex/InformalProver/prompts/computation_auditor.md` - `/home/gdk/guodk/RSPR/workspace/problem_5th_interval_family.md` - `/home/gdk/guodk/RSPR/workspace/routes/synthesis_trans...",
+          "timestamp_utc": "2026-06-15T10:30:28.855325+00:00"
+        },
+        {
+          "channel": "verification_reports",
+          "head": [
+            "# Computation Audit",
+            "## Inputs Read",
+            "- `/home/gdk/guodk/InformalCodex/InformalProver/prompts/computation_auditor.md`"
+          ],
+          "kind": "computation_audit_transition_active_face_barrier_20260615",
+          "source_path": "routes/transition_active_face_barrier_diagnostic_1.md",
+          "summary": "# Computation Audit ## Inputs Read - `/home/gdk/guodk/InformalCodex/InformalProver/prompts/computation_auditor.md` - `/home/gdk/guodk/RSPR/workspace/problem_5th_interval_family.md` - `/home/gdk/guodk/RSPR/workspace/routes/synthesis_trans...",
+          "timestamp_utc": "2026-06-15T10:46:13.986155+00:00"
+        },
+        {
+          "channel": "verification_reports",
+          "head": [
+            "# Computation Audit",
+            "## Inputs Read",
+            "- `/home/gdk/guodk/InformalCodex/InformalProver/prompts/computation_auditor.md`"
+          ],
+          "kind": "computation_audit_transition_face_matrix_dual_probe_20260615",
+          "source_path": "routes/transition_face_matrix_dual_probe_audit_1.md",
+          "summary": "# Computation Audit ## Inputs Read - `/home/gdk/guodk/InformalCodex/InformalProver/prompts/computation_auditor.md` - `/home/gdk/guodk/RSPR/workspace/problem_5th_interval_family.md` - `/home/gdk/guodk/RSPR/workspace/STATUS.md` - `/home/gd...",
+          "timestamp_utc": "2026-06-15T11:13:07.259563+00:00"
+        },
+        {
+          "channel": "verification_reports",
+          "head": [
+            "# Definition Audit",
+            "## Inputs Read",
+            "- `/home/gdk/guodk/InformalCodex/InformalProver/prompts/definition_auditor.md`"
+          ],
+          "kind": "definition_audit_transition_chart_semantics_20260615",
+          "source_path": "routes/definition_audit_transition_chart_semantics_1.md",
+          "summary": "# Definition Audit ## Inputs Read - `/home/gdk/guodk/InformalCodex/InformalProver/prompts/definition_auditor.md` - `/home/gdk/guodk/RSPR/workspace/problem_5th_interval_family.md` - `/home/gdk/guodk/RSPR/workspace/STATUS.md` - `/home/gdk/...",
+          "timestamp_utc": "2026-06-15T11:13:13.985499+00:00"
+        }
+      ],
+      "path": "memory/verification_reports.jsonl"
+    }
+  }
+}

@@ -1,0 +1,171 @@
+\documentclass[11pt]{article}
+\usepackage{klmm}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{iftex}
+\newif\ifpdfcjk
+\ifPDFTeX
+  \usepackage{CJKutf8}
+  \pdfcjktrue
+\else
+  \usepackage{fontspec}
+  \setmainfont{Droid Sans Fallback}
+  \setsansfont{Droid Sans Fallback}
+  \setmonofont{Latin Modern Mono}
+\fi
+
+\geometry{margin=1.1in}
+
+\begin{document}
+\ifpdfcjk\begin{CJK*}{UTF8}{gbsn}\fi
+
+\title{五阶区间多项式鲁棒 SPR 合成问题的阶段性进展}
+\author{}
+\date{2026年6月14日}
+\maketitle
+
+\begin{abstract}
+本文记录目前在一个五阶区间多项式鲁棒严格正实合成问题上取得的阶段性进展。
+设
+\[
+K=\{a(s)=s^5+a_1s^4+a_2s^3+a_3s^2+a_4s+a_5:
+        a_i\in[a_i^-,a_i^+],\ i=1,\ldots,5\}.
+\]
+问题是：若 $K$ 鲁棒 Hurwitz 稳定，是否总存在一个与 $a(s)$ 无关的实系数多项式
+$b(s)$，使得对每个 $a(s)\in K$，传递函数 $b(s)/a(s)$ 都是严格正实的？
+
+本文不是最终证明，也不是最终反例或最终阻碍。下面只总结已经审计通过的有限计算证据、
+当前候选路线的数学含义，以及仍需完成的证明义务。
+\end{abstract}
+
+\section{问题和采用的读法}
+
+本工作区研究的是五阶情形
+\[
+a(s)=s^5+a_1s^4+a_2s^3+a_3s^2+a_4s+a_5,\qquad
+a_i\in[a_i^-,a_i^+].
+\]
+采用的读法如下。``鲁棒 Hurwitz 稳定''意为 $K$ 中每个多项式的所有零点都在开左半平面；
+对区间多项式，这一性质可通过 Kharitonov 顶点多项式检查。``严格正实''和分子多项式
+$b(s)$ 的允许次数遵循工作区背景材料中记录的 Definition 11.1；``固定 $b(s)$''意为
+同一个实系数多项式同时适用于所有 $a(s)\in K$。
+
+背景材料把 $n\le 4$ 的对应低阶问题作为已知正向输入，并把高阶区间族问题作为开放方向。
+本进展稿只处理第一个开放阶数 $n=5$ 的当前工作状态；若将来需要正式文献引用，应在最终稿中补
+TODO，而不是在这里臆造引用。
+
+\section{当前总体状态}
+
+目前还没有经过最终验证的全局证明，也没有经过最终验证的反例、无公共分子阻碍或分支穷尽结论。
+已有进展主要是局部证书图谱中的有限计算审计：若干有限胞腔或分片已经被精确空性证书处理，
+或被替换为更细的、可重启的子分片。这样的证据可以推进局部覆盖账本，但不能单独推出原问题的
+全局结论。
+
+当前主线可概括为 Routh--Bernstein 型局部证书图谱。它把部分困难区域组织到
+$BND_{(2,4)}$、R2 局部链、alpha-exterior strict 分片等有限账本中；在每个账本内，
+计算包必须明确说明有限宇宙、边界约定、精确证书、子分片重启规则和非终局范围。最终若要成为
+原问题的证明，还需要把这些局部账本与全局区间族、Kharitonov 顶点、固定分子和严格正实定义之间
+的依赖桥完整装配起来，并通过 proof-level verification。
+
+\section{已经审计的有限证据}
+
+\subsection{R2 局部 closure-17 链}
+
+一个已经审计通过的局部链条处理了 closure-17 R2 q1-shard 中的 $140$ 个
+\texttt{k2\_Delta4} mixed source rows。该链条的有限范围如下。
+
+初始 q1 分裂后，账本中携带的残余为 $52$ 个 mixed residual children 和 $4$ 个
+frequency residual children。$52$ 个 mixed residual children 已由 remaining-residual 审计闭合。
+那 $4$ 个 frequency residual parents 进入频率尾链：levels14 q1 tail 中 $61440$ 个叶子闭合，
+$4096$ 个叶子继续携带；之后三次选定的 q2 high-side 分割每次闭合所有 $4096$ 个 side-0 子块并携带
+$4096$ 个 side-1 子块。最终的 endpoint selector atlas 先闭合 $4044$ 行，再由 residual52 包闭合
+剩余 serials $4045,\ldots,4096$ 的 $52$ 行，因此 endpoint 层面的有限计数为
+\[
+4044+52=4096.
+\]
+
+这一链条的审计结论仅是：在声明的有限局部宇宙和选定 q1/q2 分裂链中，没有剩余 blocker。
+它不表示完整 R2 闭合，不表示全局定理闭合，也不表示已经完成最终装配。
+
+\subsection{alpha-exterior strict 的 SD13 分片}
+
+最近的 alpha-exterior strict taxonomy-seed SD13 审计已经覆盖四个分片
+\texttt{sd13-001} 至 \texttt{sd13-004}。这些审计的共同含义是局部的：
+每个已处理 SD13 行要么被精确 \texttt{k2\_Delta4} Hurwitz-empty 证书接受，
+要么被替换为可重启的 SD14 子分片。这里的 ``empty'' 只指精确接受的
+\texttt{k2\_Delta4} 证书；过滤器跳过或浮点预筛选不是空性证书。
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+分片 & 输入行数 & \texttt{k2\_Delta4} Hurwitz empty & 细分行数 & 新 SD14 子分片 \\
+\midrule
+\texttt{sd13-001} & $2\,000\,000$ & $325\,638$ & $1\,674\,362$ & $26\,789\,792$ \\
+\texttt{sd13-002} & $2\,000\,000$ & $407\,903$ & $1\,592\,097$ & $25\,473\,552$ \\
+\texttt{sd13-003} & $2\,000\,000$ & $604\,444$ & $1\,395\,556$ & $22\,328\,896$ \\
+\texttt{sd13-004} & $2\,000\,000$ & $386\,157$ & $1\,613\,843$ & $17\,238\,456$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+前三个分片属于同一类 \texttt{AX\_1235\_\_StrictStrictStrictLoStrict}，细分时每行产生
+$16$ 个 SD14 子分片。第四个分片含有混合 arity：其中 $540964$ 个
+\texttt{AX\_1235} 细分行各产生 $16$ 个子分片，$1072879$ 个 \texttt{AX\_125}
+细分行各产生 $8$ 个子分片，因而
+\[
+540964\cdot 16+1072879\cdot 8=17238456.
+\]
+
+这些表格中的四个审计包均为局部、非终局证据。它们没有处理由这些分片产生的全部 SD14 子分片，
+也没有处理 \texttt{sd13-005}、\texttt{sd13-006}，更没有闭合完整 alpha-exterior、
+全局 $BND_{(2,4)}$、off-chart 区域或原问题的最终证明。
+
+\section{候选路线和未验证内容}
+
+当前候选路线不是一个已经完成的证明，而是一个可继续推进的有限账本策略。它的核心是：
+对选定局部区域构造可重放的精确证书；对证书不能接受的行，不把它们当作失败或反例，
+而是把它们替换为更细的可重启子分片；待局部账本足够完整后，再建立依赖桥和装配桥。
+
+R2 closure-17 q1-shard/tail 链的局部闭合使旧的高侧频率尾 blocker 在该有限范围内不再是当前主阻碍。
+主分支综合因此把工作重心转向 alpha-exterior strict 分片流，并把其他非 R2 残余账本、
+100x threshold 或新 selector、tail-lower selector/lift，以及最终 dependency/assembly bridge
+保留为排队义务。这个排序是路线状态，不是数学终局结论。
+
+\section{仍需完成的证明义务}
+
+目前最直接的有限计算义务是继续处理 \texttt{sd13-005} 和 \texttt{sd13-006}。其中
+\texttt{sd13-005} 的服务器包已经准备好，目标为全局 SD13 行 $8000001,\ldots,10000000$，
+共 $2000000$ 行，manifest family 为
+\texttt{AX\_125\_\_StrictStrictLoLoStrict}；返回结果仍需新鲜 Computation Auditor 审计后
+才能成为可用证据。
+
+其次，四个已审计 SD13 分片已经产生大量 SD14 子分片。这些 SD14 子分片只是重启账本，
+还不是闭合证书；必须继续逐批处理、审计，并与其他有限账本整合。
+
+最后，所有局部证据还需要一个 proof-level 的依赖和装配桥。该桥必须说明哪些局部账本覆盖哪些
+Routh 图谱区域，怎样处理尚未闭合的 $BND_{(2,4)}$ 全局部分和 off-chart 区域，怎样把局部
+selector 或 Hurwitz-empty 证书转化为原始区间族问题中的固定分子结论，以及所有定义和边界约定
+如何保持一致。在这一步完成并经过最终验证以前，不能声称全局定理已经证明。
+
+\section{阶段性结论}
+
+截至本文记录的状态，已经取得的可靠进展是：若干有限局部账本经过审计，特别是 R2 closure-17
+q1-shard/tail 链的有限范围闭合，以及 alpha-exterior strict SD13 四个分片的局部处理。
+这些进展显著压缩了若干计算残余，并提供了可继续重启的 SD14 子分片账本。
+
+但原问题仍然开放于本工作区当前状态中：没有最终 proof-level 证明，没有最终反例或阻碍，
+没有完整 alpha-exterior 或全局 $BND_{(2,4)}$ 闭合，没有 off-chart 闭合，也没有分支穷尽结论。
+
+\paragraph{证据说明。}
+本文依据的关键内部材料包括：问题陈述 \texttt{problem\_5th\_interval\_family.md}；
+当前状态 \texttt{STATUS.md}；主分支综合
+\texttt{synthesis\_after\_r2\_closure17\_q1\_shard\_140\_closure\_1.md}；
+SD13 分片 \texttt{sd13-001} 至 \texttt{sd13-004} 的审计包；以及 R2 closure-17、
+frequency-tail chain 和 $4096$ endpoint integration 的审计包。这些是内部证据说明，
+不是外部文献引用。
+
+\ifpdfcjk\end{CJK*}\fi
+\end{document}

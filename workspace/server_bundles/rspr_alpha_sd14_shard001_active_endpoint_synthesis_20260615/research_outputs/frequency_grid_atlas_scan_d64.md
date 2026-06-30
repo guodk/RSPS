@@ -1,0 +1,119 @@
+# Alpha SD14 Frequency Grid Atlas Scan
+
+classification: exploratory-diagnostic-not-proof-evidence
+
+This diagnostic scans a fixed dyadic frequency grid. On each frequency segment it tries the selector atlas by exact Bernstein coefficients with no recursive subdivision. It is not audited proof evidence.
+
+## Parameters
+
+```text
+limit: 8
+grid_denominator: 64
+no_base: False
+```
+
+## Selector Atlas
+
+```text
+b_7299: (1,7520,10010,10010,7299,9/100)
+b_001: (1,7520,10010,10010,7299,1/100)
+b_0001: (1,7520,10010,10010,7299,1/10000)
+r2_boundary_new: (1,37599629/5000,200199547/20000,100100999/10000,729900183/100000,89999101/1000000000)
+r2_mixed_d_1_50000: (1,9399837/1250,50049899/5000,50050499/5000,364948701/50000,450991/5000000)
+r2_boundary_new_p5_active_midpoint: (1,37599629/5000,200199547/20000,100100999/10000,729900183/100000,575622686015888366215240947952500040131464712898496333556500704834411706580774641687/16080720009728235959163350136058558216210440968984014897985873720641061864444515764000)
+r2_mixed_d_1_50000_p5_active_midpoint: (1,9399837/1250,50049899/5000,50050499/5000,364948701/50000,2276430932984849946862218924305568163067477941995107827982227252463152081440684731/50476200936281736411556444151125455352122958489517836942354367733747505040779230000)
+local_mid_p4_17808: (1,1/1000000,20000,20000,17808,1/1000000)
+local_high_p1_7000: (1,7000,1/1000000,1/1000000,1/1000000,1/1000000)
+```
+
+## Counts
+
+```text
+PASS_COMMON: 63
+RESIDUAL: 1
+common_selector:b_7299: 63
+```
+
+## Segment Summary
+
+```text
+[0,1/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[1/64,1/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[1/32,3/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[3/64,1/16] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[1/16,5/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[5/64,3/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[3/32,7/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[7/64,1/8] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[1/8,9/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[9/64,5/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[5/32,11/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[11/64,3/16] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[3/16,13/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[13/64,7/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[7/32,15/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[15/64,1/4] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[1/4,17/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[17/64,9/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[9/32,19/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[19/64,5/16] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[5/16,21/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[21/64,11/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[11/32,23/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[23/64,3/8] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[3/8,25/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[25/64,13/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[13/32,27/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[27/64,7/16] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[7/16,29/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[29/64,15/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[15/32,31/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[31/64,1/2] status=RESIDUAL common=- rowwise_ok=0/8 best=b_7299:0/8 residuals=15999969,15999970,15999971,15999972,15999973,15999974,15999975,15999976
+[1/2,33/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[33/64,17/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[17/32,35/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[35/64,9/16] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[9/16,37/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[37/64,19/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[19/32,39/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[39/64,5/8] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[5/8,41/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[41/64,21/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[21/32,43/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[43/64,11/16] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[11/16,45/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[45/64,23/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[23/32,47/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[47/64,3/4] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[3/4,49/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[49/64,25/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[25/32,51/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[51/64,13/16] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[13/16,53/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[53/64,27/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[27/32,55/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[55/64,7/8] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[7/8,57/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[57/64,29/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[29/32,59/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[59/64,15/16] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[15/16,61/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[61/64,31/32] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[31/32,63/64] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+[63/64,1] status=PASS_COMMON common=b_7299 rowwise_ok=8/8 best=b_7299:8/8 residuals=-
+```
+
+## Residual Detail
+
+```text
+segment [31/64,1/2]
+  b_7299: ok_count=0, first_failure=serial15999969 ok=False value=-23637971263456091083274775646769672024254589918822107982436103942694593987123758197447134854369034827488895667352443497243564234594076581/29043267578729427212956578481923334275476460738216471094222384705415260503154519747265370979508319264024626016119310098622316544000000000 vertex=k2 index=(1, 1, 1, 1, 1, 1, 3) slab=[31/64,1/2] depth=0 stats=(2, 1, 0, 0)
+  b_001: ok_count=0, first_failure=serial15999969 ok=False value=-23638663591780492654034250527511398005108986096121259868605444370813258297024703028515181712110504279032828876806926550601309262258026109/29043267578729427212956578481923334275476460738216471094222384705415260503154519747265370979508319264024626016119310098622316544000000000 vertex=k2 index=(1, 1, 1, 1, 1, 1, 3) slab=[31/64,1/2] depth=0 stats=(2, 1, 0, 0)
+  b_0001: ok_count=0, first_failure=serial15999969 ok=False value=-2363874926741063734841573554400318659523971762306202991451890024879294300537494495135985251075601112366139061147691882845433020943143986309/2904326757872942721295657848192333427547646073821647109422238470541526050315451974726537097950831926402462601611931009862231654400000000000 vertex=k2 index=(1, 1, 1, 1, 1, 1, 3) slab=[31/64,1/2] depth=0 stats=(2, 1, 0, 0)
+  r2_boundary_new: ok_count=0, first_failure=serial15999969 ok=False value=-236392932178482090847912567033531426438335828631313305990986025834471089652512285395844291198380249243172355363495530375697814688685355321243209/290432675787294272129565784819233342754764607382164710942223847054152605031545197472653709795083192640246260161193100986223165440000000000000000 vertex=k2 index=(1, 1, 1, 1, 1, 1, 3) slab=[31/64,1/2] depth=0 stats=(2, 1, 0, 0)
+  r2_mixed_d_1_50000: ok_count=0, first_failure=serial15999969 ok=False value=-1181972682688974509732920858055601528925271977348956456249997585412808363437652345126738263252065298671463121393222778731122138574808242297269/1452163378936471360647828924096166713773823036910823554711119235270763025157725987363268548975415963201231300805965504931115827200000000000000 vertex=k2 index=(1, 1, 1, 1, 1, 1, 3) slab=[31/64,1/2] depth=0 stats=(2, 1, 0, 0)
+  r2_boundary_new_p5_active_midpoint: ok_count=0, first_failure=serial15999969 ok=False value=-1597245372355196514041067095241317202919115902054479256507104266401445457954800260564344964515497904530114486911302003954339522681591242097374928021255536464438475986030960516102582335692848725488237989744539985048247287/1962338882778006868919889957062865974909930798047306607727440761891763567665183327862805423184690121633255047059808423298998053403716440752723072303779034268995071407778576623983484793433702518221396647084032000000000000 vertex=k2 index=(1, 1, 1, 1, 1, 1, 3) slab=[31/64,1/2] depth=0 stats=(2, 1, 0, 0)
+  r2_mixed_d_1_50000_p5_active_midpoint: ok_count=0, first_failure=serial15999969 ok=False value=-119324951312746503053715249891097939941115188277486541955143125728763948410291594591756548423124659974599020069374524342486607841804305958103930302226632554822264940765983775635392387580913120869863113373710234712464413/146599381015014331356488756323343573890150344176539699347123402487992353527650556851880200341375319949454753257604374424273381473459394824238873860551931454295928633820502845654398005548940343326484948058112000000000000 vertex=k2 index=(1, 1, 1, 1, 1, 1, 3) slab=[31/64,1/2] depth=0 stats=(2, 1, 0, 0)
+  local_mid_p4_17808: ok_count=0, first_failure=serial15999969 ok=False value=-4126224281479041425141462480997706475116750534877936327920056837547353596878438854150278835747341097690337968152175250410251631533657281231/56725131989705912525305817347506512256789962379329045105903095127764180670223671381377677694352186062548097687733027536371712000000000000 vertex=k2 index=(1, 1, 1, 1, 1, 1, 5) slab=[31/64,1/2] depth=0 stats=(2, 1, 0, 0)
+  local_high_p1_7000: ok_count=0, first_failure=serial15999969 ok=False value=-7208398395539536119371995219503613614050193231605913812217254313235927227496192631489795544326787833979327025054604200934309178077151/4051795142121850894664701239107608018342140169952074650421649651983155762158833670098405549596584718753435549123787681169408000000 vertex=k1 index=(1, 1, 1, 1, 1, 1, 5) slab=[31/64,1/2] depth=0 stats=(1, 0, 0, 0)
+```

@@ -1,0 +1,221 @@
+# Computation Audit
+
+Classification: `local-partial-computation-progress`.
+
+This packet records a reproducible `q5/h4` continuation for one of the ten
+`100x` mixed residuals left by split 7.  It is local to
+`/home/gdk/guodk/RSPR/workspace`.  It is not a global proof, not a
+counterexample, not a no-common-`P^5` obstruction, and not branch exhaustion.
+
+## Inputs Used
+
+- `research_outputs/synthesis_first_sd14_transition_branch_queue_23.md`
+- `research_outputs/computation_first_sd14_transition_qbits_100x_near_q2q3_residual_split_7.md`
+- `tools/rspr_bernstein.py`
+
+This packet writes only:
+
+```text
+/home/gdk/guodk/RSPR/workspace/research_outputs/computation_first_sd14_transition_qbits_100x_near_q2q3_residual_split_8.md
+```
+
+## Reproducible Setup
+
+The alpha interval, local chart, accepted vertices, and direct
+compactified-frequency numerator are the same as in split 7.
+
+```text
+alpha in [4817457/102400000,12043643/256000000],
+
+h_j = alpha + (U_j-alpha) q_j,  j in {1,2,3,5},
+U=(15/4,15/2,15/2,15/4,3/4),
+
+l=(15/4-h1, 15/2-h2, 15/2-h3, 15/4-h4, 3/4-h5),
+u=(25/4+h1, 25/2+h2, 25/2+h3, 25/4+h4, 5/4+h5),
+
+k1=(l1,u2,u3,l4,l5),
+k2=(u1,l2,l3,u4,u5),
+k3=(u1,u2,l3,l4,u5),
+k4=(l1,l2,u3,u4,l5).
+```
+
+Positive boxes in this packet are certified by exact Bernstein positivity of
+`Delta4` at all four accepted vertices, followed by exact compactified
+frequency positivity with
+
+```text
+b_center(s)=s^5+7520s^4+10010s^3+10010s^2+7299s+9/100.
+```
+
+Hurwitz `Delta4` Bernstein checks used variable order
+
+```text
+(alpha,q1,q2,q3,q5,h4)
+```
+
+and degree vector
+
+```text
+(4,2,2,2,2,2).
+```
+
+Frequency checks used variable order
+
+```text
+(alpha,q1,q2,q3,q5,h4,u)
+```
+
+and degree vector
+
+```text
+(1,1,1,1,1,1,5).
+```
+
+## Target Residual
+
+The processed split-7 residual is:
+
+```text
+RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02.
+```
+
+This is the highest-`q5` next high-side staircase child among the ten split-7
+residuals, and it is not one of the 37 carried split-6 residuals.
+
+Its fixed coordinates are:
+
+```text
+q1=[1356/262144,85/16384],
+q2=[12509/8388608,49/32768],
+q3=[67269/67108864,269111/268435456],
+q5=[515/524288,129/131072],
+h4=[501071/80000000,50141/8000000].
+```
+
+The split-8 child segment maps are:
+
+```text
+Q5_00_01=[515/524288,2061/2097152]
+Q5_01_02=[2061/2097152,1031/1048576]
+Q5_02_03=[1031/1048576,2063/2097152]
+Q5_03_04=[2063/2097152,129/131072]
+
+H4_00_01=[501071/80000000,2004623/320000000]
+H4_01_02=[2004623/320000000,1002481/160000000]
+H4_02_03=[1002481/160000000,2005301/320000000]
+H4_03_04=[2005301/320000000,50141/8000000]
+```
+
+## Certified Positive Boxes
+
+This split promoted 6 disjoint positive boxes.  The table records the exact
+worst all-vertex `Delta4` row and exact worst compactified-frequency row for
+each box.
+
+| box | q5/h4 segment | worst `Delta4` row | worst frequency row |
+|---|---|---|---|
+| `PR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_00_01_H4_00_01` | `Q5_00_01,H4_00_01` | `k2,Delta4`, idx `(4,2,2,2,2,2,0)`, lower `1273561823399944594296846258521105511331336261718983/3961408125713216879677197516800000000000000000000000000` | `k2`, slab `[503/1024,2013/4096]`, depth `12`, idx `(1,1,1,1,1,1,3)`, lower `2863085460602915606279167401363/99035203142830421991929937920000000`, stats `(44,24,20,12)` |
+| `PR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_00_01_H4_01_02` | `Q5_00_01,H4_01_02` | `k2,Delta4`, idx `(4,2,2,2,2,2,0)`, lower `483507501438006758815451920454101114806792003205063/3961408125713216879677197516800000000000000000000000000` | `k2`, slab `[4025/8192,2013/4096]`, depth `13`, idx `(1,1,1,1,1,1,2)`, lower `6094611647346365394849508682623167/316912650057057350374175801344000000000`, stats `(46,25,21,13)` |
+| `PR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_01_02_H4_00_01` | `Q5_01_02,H4_00_01` | `k2,Delta4`, idx `(4,2,2,2,2,2,0)`, lower `492077237158100486783514826600437740243901787306229/1980704062856608439838598758400000000000000000000000000` | `k2`, slab `[4025/8192,2013/4096]`, depth `13`, idx `(1,1,1,1,1,1,2)`, lower `22681165251672815930655592174439487/316912650057057350374175801344000000000`, stats `(46,25,21,13)` |
+| `PR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_01_02_H4_01_02` | `Q5_01_02,H4_01_02` | `k2,Delta4`, idx `(4,2,2,2,2,2,0)`, lower `97050085062109950167878058741659592852229338049269/1980704062856608439838598758400000000000000000000000000` | `k2`, slab `[4025/8192,8051/16384]`, depth `14`, idx `(1,1,1,1,1,1,4)`, lower `305269711273637051536698263745753063/20282409603651670423947251286016000000000`, stats `(48,26,22,14)` |
+| `PR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_02_03_H4_00_01` | `Q5_02_03,H4_00_01` | `k2,Delta4`, idx `(4,2,2,2,2,2,0)`, lower `694747124342284755856082656253305264044270887505933/3961408125713216879677197516800000000000000000000000000` | `k2`, slab `[4025/8192,2013/4096]`, depth `13`, idx `(1,1,1,1,1,1,2)`, lower `13093209477728710958433888007073727/316912650057057350374175801344000000000`, stats `(46,25,21,13)` |
+| `PR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_03_04_H4_00_01` | `Q5_03_04,H4_00_01` | `k2,Delta4`, idx `(4,2,2,2,2,2,0)`, lower `25333735842387246322750329229899678875046137524963/247588007857076054979824844800000000000000000000000000` | `k2`, slab `[4025/8192,2013/4096]`, depth `13`, idx `(1,1,1,1,1,1,2)`, lower `3505253703784605986212183839707967/316912650057057350374175801344000000000`, stats `(46,25,21,13)` |
+
+## Certified Hurwitz-Empty Boxes
+
+```text
+NONE
+```
+
+No child in this subblock had exact `k2,Delta4` Bernstein upper bound below
+zero.
+
+## Residual Ledger
+
+The 10 rows below are the exact mixed blockers left inside the processed
+split-7 residual after subtracting the 6 promoted positive boxes.  Each has a
+negative `k2,Delta4` lower bound and a positive `k2,Delta4` upper bound.
+
+| residual | q5/h4 segment | exact `k2,Delta4` lower | exact `k2,Delta4` upper |
+|---|---|---|---|
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_00_01_H4_02_03` | `Q5_00_01,H4_02_03` | idx `(4,2,2,2,2,2,0)`, `-306547175254423121831001338033281337315473344521273/3961408125713216879677197516800000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `2916224291811648559854812080336819253303172415078835892303/166153499473114484112975882535043072000000000000000000000000` |
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_00_01_H4_03_04` | `Q5_00_01,H4_03_04` | idx `(4,2,2,2,2,2,0)`, `-43864088267093801905700540677641673801418391258401/158456325028528675187087900672000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `2883088254268944141209160207428427381638812757701544849487/166153499473114484112975882535043072000000000000000000000000` |
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_01_02_H4_02_03` | `Q5_01_02,H4_02_03` | idx `(4,2,2,2,2,2,0)`, `-297977244399126609030288169327307582338303655813899/1980704062856608439838598758400000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `11616342615700155608915099886200505105558683557076756942337/664613997892457936451903530140172288000000000000000000000000` |
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_01_02_H4_03_04` | `Q5_01_02,H4_03_04` | idx `(4,2,2,2,2,2,0)`, `-27720190049024367632439354304258551413107887771331/79228162514264337593543950336000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `11483798468510615301302378393760715715633197985851112771073/664613997892457936451903530140172288000000000000000000000000` |
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_02_03_H4_01_02` | `Q5_02_03,H4_01_02` | idx `(4,2,2,2,2,2,0)`, `-95307162079739555125070077114802928997874651007987/3961408125713216879677197516800000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `5850166074349898837813866090999633247169203304370874019171/332306998946228968225951765070086144000000000000000000000000` |
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_02_03_H4_02_03` | `Q5_02_03,H4_02_03` | idx `(4,2,2,2,2,2,0)`, `-885361803232255911271281730903289177637741278734323/3961408125713216879677197516800000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `5783894032002185399106357754675909659537605926919085157731/332306998946228968225951765070086144000000000000000000000000` |
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_02_03_H4_03_04` | `Q5_02_03,H4_03_04` | idx `(4,2,2,2,2,2,0)`, `-67016671964610572503302092204486139275013159826923/158456325028528675187087900672000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `5717621959898053928784940008052904012940839670448023072099/332306998946228968225951765070086144000000000000000000000000` |
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_03_04_H4_01_02` | `Q5_03_04,H4_01_02` | idx `(4,2,2,2,2,2,0)`, `-24044655948366975472939166458766576831262998632157/247588007857076054979824844800000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `11651777593873389317757225864254888732293516247219641411467/664613997892457936451903530140172288000000000000000000000000` |
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_03_04_H4_02_03` | `Q5_03_04,H4_02_03` | idx `(4,2,2,2,2,2,0)`, `-73423069909776950091444844673706461012429702865053/247588007857076054979824844800000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `11519233512159239807312095190801219653762274550599583688587/664613997892457936451903530140172288000000000000000000000000` |
+| `RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02_S8_Q5_03_04_H4_03_04` | `Q5_03_04,H4_03_04` | idx `(4,2,2,2,2,2,0)`, `-4912060241673707101310668216596798946738159006949/9903520314283042199192993792000000000000000000000000` | idx `(0,0,0,0,0,0,0)`, `11386689370932254233639145696748986457300695095940979517323/664613997892457936451903530140172288000000000000000000000000` |
+
+## Remaining Ledger After Split 8
+
+The processed split-7 residual
+
+```text
+RR1000_R07_RES_LOW_RIGHT_Q5_00_01_H4_03_04_S7_Q5_03_04_H4_01_02
+```
+
+is replaced by:
+
+```text
+6 certified positive boxes listed above,
+10 mixed residuals listed above.
+```
+
+New certified Hurwitz-empty boxes:
+
+```text
+NONE
+```
+
+The other 9 split-7 residuals are carried unchanged.  The other 37 split-6
+mixed residuals are carried unchanged and were not processed in this packet.
+Higher REM16 rows and lower structured residual remainders not targeted in
+split 6 or split 7 are also carried unchanged.
+
+The local high-side mixed ledger count changes as follows:
+
+```text
+before split 8: 47 = 10 split-7 residuals + 37 carried split-6 residuals
+after split 8:  56 = 10 new split-8 residuals + 9 carried split-7 residuals
+                    + 37 carried split-6 residuals
+```
+
+## Restartable Next Steps
+
+```text
+1. Continue the same high-side staircase on one of the 10 new split-8
+   residuals, or on another carried split-7 residual.
+2. The all-high child S7_Q5_03_04_H4_03_04 remains a priority boundary
+   residual, but this packet does not replace it.
+3. A sharper Delta4=0 threshold certificate may replace repeated staircase
+   steps, but this packet records only the finite split certificates above.
+```
+
+## Conclusion Mapping
+
+```text
+OUTPUT_STATUS =
+  PARTIAL_PASS_AUDIT_WITH_6_NEW_SPLIT_8_Q5_H4_POSITIVE_BOXES
+
+CERTIFIED_POSITIVE_BOXES =
+  6 boxes listed in the certified-positive table
+
+POSITIVE_SELECTOR_USED =
+  s^5+7520s^4+10010s^3+10010s^2+7299s+9/100
+
+NEW_CERTIFIED_HURWITZ_EMPTY_BOXES =
+  NONE
+
+NEW_MIXED_RESIDUALS =
+  10 rows listed in the residual ledger
+
+TARGET_COUNTEREXAMPLE_CLAIM = 0
+GLOBAL_PROOF_CLAIM = 0
+BRANCH_EXHAUSTION_CLAIM = 0
+LOCAL_ONLY = 1
+```
+
+COMPUTATION_AUDITOR_DONE output=research_outputs/computation_first_sd14_transition_qbits_100x_near_q2q3_residual_split_8.md

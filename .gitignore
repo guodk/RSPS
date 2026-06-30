@@ -1,0 +1,12 @@
+# Cache / temp / build directories
+.cache/
+.pycache/
+.pycache-runtime/
+.tmp/
+.uv-cache/
+logs/
+
+# Files exceeding GitHub's 100MB limit (kept local only)
+/workspace/routes/routh_bnd24_alpha_exterior_strict_sd12_subchildren_batch_1.md
+/workspace/routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd11_batch_1.md
+/workspace/routes/routh_bnd24_alpha_exterior_strict_sd11_subchildren_batch_1.md

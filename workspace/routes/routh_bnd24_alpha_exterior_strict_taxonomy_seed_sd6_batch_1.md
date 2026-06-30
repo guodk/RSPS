@@ -1,0 +1,646 @@
+# Computation Audit
+
+## Inputs Read
+- `/home/gdk/guodk/project/InformalProver/prompts/computation_auditor.md`
+- `/home/gdk/guodk/project/InformalProver/memory.md`
+- `STATUS.md`
+- `problem_5th_interval_family.md`
+- `sketch/target_contract.md`
+- `sketch/routh_bnd24_alpha_exterior_plan_1.md`
+- `sketch/routh_bnd24_alpha_exterior_adaptive_selector_plan_1.md`
+- `routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd5_batch_1.md`
+- `routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd4_batch_1.md`
+- `routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd3_batch_1.md`
+- `routes/routh_bnd24_alpha_exterior_strict_factor_ledger_1.md`
+- `routes/routh_bnd24_alpha_exterior_strict_failure_taxonomy_1.md`
+- `routes/computation_spr5_encoding_1.md`
+- `routes/source_theorem_fixed_b_kharitonov_spr5_bridge_1.md`
+- `routes/routh_bnd24_alpha_exterior_strict_sd6_subchildren_batch_1.md`
+
+Workspace note: `memory.md` is absent under `/home/gdk/guodk/RSPR/workspace`; the project memory file above was read as the available memory context.
+
+Filled computation-audit paths:
+- Problem file: `problem_5th_interval_family.md`
+- Claim file: exactly the 98 rank-361 taxonomy-seed SD6 restartable subchildren with aggregate digest `b2f69fbf4770a30b7a9362473e17fa69c405a3047135feb478ec3a46189490a2`.
+- Computation artifacts: the route packets above and the non-persistent exact `Q(alpha)` Bernstein replay described here.
+- Output file: `routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd6_batch_1.md`
+
+No subagents were spawned. No `proof.tex`, `STATUS.md`, problem file, sketch artifact, verifier artifact, regulator/synthesis artifact, existing route packet, or non-assigned sidecar was edited.
+
+Source checksums read in this run:
+
+```text
+5d912a257dbfd7bf47780eecb6d79af93108f6a634ef58f7a276da35141011c1  /home/gdk/guodk/project/InformalProver/prompts/computation_auditor.md
+854795e6085b394981306d12b258b3c8c72a987144b3e1de91c0202bbd3f7a61  /home/gdk/guodk/project/InformalProver/memory.md
+f8d2f45fe2bec2e0511db060634676a944f7ad8fed6af67e9c40269618af8305  STATUS.md
+48acca815c3817edb3e38679fc926d8f39d129aebc915da98e67a5d4a31984a5  problem_5th_interval_family.md
+d1d3110b32caafe3160b227c7685911ac017ce279602138403b44b12b39fa293  sketch/target_contract.md
+b50b5837d6c50d9e8565f1549c0c93d74545dd274258b6fe6a5ddd651d6e12bf  sketch/routh_bnd24_alpha_exterior_plan_1.md
+6c4b6d2de2e672e12e9c66ed02ca295eff2cb75b62f49e78b1d72e2daa5ef32a  sketch/routh_bnd24_alpha_exterior_adaptive_selector_plan_1.md
+f98778b5227527fe35f6af3ebc0db5de10da3753654165593b5df4ebc546931a  routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd5_batch_1.md
+a5bc5564198d7a5b53ace2e1325a2db483e8c0649484483487caf06dfeae12dd  routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd4_batch_1.md
+2bc1fe0d97a461ed7027e23e2fecd073ed0a11b12b702c81ec9428d511608cce  routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd3_batch_1.md
+cab3d451b08127d6bc4cbf19aadbcc26be8cf3c9d226eb2ec6a4f040e957d513  routes/routh_bnd24_alpha_exterior_strict_factor_ledger_1.md
+dd599318de6ae2cd2d41c83b2c74d53cfcbe803c6517441aa2fc2a2d27a982d6  routes/routh_bnd24_alpha_exterior_strict_failure_taxonomy_1.md
+1a0a8ea4db7e343f579aba8e4c19989893cef7a9e6edc8dde07809844f60ada4  routes/computation_spr5_encoding_1.md
+308bd0108528714ab56792bb7fccf61261a88c28a3cdcc5148f594945572f145  routes/source_theorem_fixed_b_kharitonov_spr5_bridge_1.md
+44b619624ac9cbefd7a2b672db3936fc224194cdd1b436fe0ae204b35f5e7023  routes/routh_bnd24_alpha_exterior_strict_sd6_subchildren_batch_1.md
+```
+
+## Finite Universe
+- Parameters:
+  ```text
+  task_rank = 364
+  input_source_rank = 361
+  directed_policy_source_rank = 353
+  r = 1/4
+  selected leaf = BND_(2,4)
+  H = 23/1000
+  G = 4817457/102400000
+  P(h)=256h^4+4608h^3+65696h^2+251440h-11975
+  alpha = the unique root of P in
+          (4817457/102400000,12043643/256000000)
+  base_field = Q(alpha)=Q[h]/(P(h))
+  U=(15/4,15/2,15/2,15/4,3/4)
+  ```
+- Input SD6 universe:
+  ```text
+  input_taxonomy_seed_sd6_children_expected: 98
+  input_taxonomy_seed_sd6_children_reconstructed: 98
+  input_taxonomy_seed_sd6_digest_sha256: b2f69fbf4770a30b7a9362473e17fa69c405a3047135feb478ec3a46189490a2
+  input_taxonomy_seed_sd6_digest_status: matched_rank361_before_counting
+  ```
+- Raw SD6 strict-coordinate semantics:
+  ```text
+  q_j=(h_j-alpha)/(U_j-alpha)
+  N00000_j: closed q_j in [0,1/64], raw 0 < q_j <= 1/64
+  N00001_j: closed q_j in [1/64,1/32], raw 1/64 < q_j <= 1/32
+  N00010_j: closed q_j in [1/32,3/64], raw 1/32 < q_j <= 3/64
+  N00011_j: closed q_j in [3/64,1/16], raw 3/64 < q_j <= 1/16
+  N00100_j: closed q_j in [1/16,5/64], raw 1/16 < q_j <= 5/64
+  N00101_j: closed q_j in [5/64,3/32], raw 5/64 < q_j <= 3/32
+  N00110_j: closed q_j in [3/32,7/64], raw 3/32 < q_j <= 7/64
+  N00111_j: closed q_j in [7/64,1/8], raw 7/64 < q_j <= 1/8
+  N01000_j: closed q_j in [1/8,9/64], raw 1/8 < q_j <= 9/64
+  N01001_j: closed q_j in [9/64,5/32], raw 9/64 < q_j <= 5/32
+  N01010_j: closed q_j in [5/32,11/64], raw 5/32 < q_j <= 11/64
+  N01011_j: closed q_j in [11/64,3/16], raw 11/64 < q_j <= 3/16
+  N01100_j: closed q_j in [3/16,13/64], raw 3/16 < q_j <= 13/64
+  N01101_j: closed q_j in [13/64,7/32], raw 13/64 < q_j <= 7/32
+  N01110_j: closed q_j in [7/32,15/64], raw 7/32 < q_j <= 15/64
+  N01111_j: closed q_j in [15/64,1/4], raw 15/64 < q_j <= 1/4
+  Lo_j: 0 <= h_j <= H
+  plus selected BND_(2,4) predicates and four-vertex Hurwitz predicates.
+  ```
+- Boundary cases:
+  - Strict lower faces `q_j=0`, equivalently `h_j=alpha`, are auxiliary and assigned to smaller strict masks or alpha-boundary bookkeeping.
+  - SD6 internal split faces are assigned to the lower child.
+  - Complement `Lo` faces retain the earlier closed-face priority convention.
+
+## Exhaustiveness
+- Argument:
+  - The 98 SD6 child rows were read from the SD6 restart list in `routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd5_batch_1.md`.
+  - The aggregate SHA-256 digest `b2f69fbf4770a30b7a9362473e17fa69c405a3047135feb478ec3a46189490a2` matched the expected rank-361 digest before any outcome count was made.
+  - Each SD6 child was processed exactly once.
+  - The rank-353 directed row policy was applied in order: first `S_23`, then coordinate-5 `S_15` where coordinate 5 is strict, then `k2,Delta4` Hurwitz emptiness.
+  - Selected-empty certificates were accepted only when all Bernstein coefficients of the selected row were nonpositive on the closed SD6 box.
+  - Hurwitz-empty certificates were accepted only when all Bernstein coefficients of `k2,Delta4` were nonpositive on the closed SD6 box.
+  - No adaptive selector or open-face certificate is accepted in this packet. No fully replayable active-row, selector, zero-locus, weighted-strictness, or semialgebraic implication ledger for the survivors is present in the required inputs.
+  - Every SD6 child not emptied by the directed rows is replaced below by a finite exact SD7 strict-coordinate halving list with checksum data.
+- Symmetry or quotient reductions: NONE.
+- Missing cases: NONE for the declared 98 rank-361 taxonomy-seed SD6 subchildren. The 220 new SD7 children are restartable pending children, not certified leaves.
+
+## Evidence
+
+### Exact Method
+The replay was run as `uv run python -B -` using Python standard-library `fractions.Fraction`. No persistent scratch script was written.
+
+Algebraic coefficients were represented as cubic representatives in `Q(alpha)` modulo
+
+```text
+256 alpha^4+4608 alpha^3+65696 alpha^2+251440 alpha-11975=0.
+```
+
+Signs were certified by exact rational interval evaluation on the isolating interval for `alpha`. Zero was accepted only for the exact zero representative. The initial isolating interval separated every sign in this run:
+
+```text
+sign_oracle_refinements: 0
+sign_oracle_max_refinements_per_sign: 0
+```
+
+The tensor power-to-Bernstein conversion used
+
+```text
+x^a = sum_{beta >= a} prod_j binom(beta_j,a_j)/binom(d_j,a_j) B_{beta,d}(x).
+```
+
+Rows tested:
+
+```text
+S_23 = 2 Delta3(k2)-Delta2(k2)
+  Bernstein degree: (2,1,2,1,1)
+  coefficient count: 72
+S_15 = 2 Delta5(k1)-Delta4(k1)
+  Bernstein degree: (2,2,2,2,3)
+  coefficient count: 324
+  applicable children: 80
+k2,Delta4
+  Bernstein degree: (2,2,2,2,2)
+  coefficient count: 243
+```
+
+### Local Outcomes
+The status table below is canonical newline-terminated data. Its checksums are:
+
+```text
+status_table_digest_sha256: 75039373785e7ae64c38463c49b2bd5ee9fa7f2c7a834f9f08cd74ed8a5fa782
+empty_status_digest_sha256: c40129206b398596df8b172a6b0104373c3935d6a1cc68a8f7a0e2ebf7dad3ea
+subdivided_status_digest_sha256: 77696e9330848f508ba2bb32152f97936f3e4312545a0a83704a1ffd5fc7756b
+```
+
+```text
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00000_h2N00000_h3N00000_h5N00000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=16 | child_digest=97e0e614f52d8556e6f809a68b1c7279e607eeb77e08f95df776278d04e304ee
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00000_h2N00000_h3N00000_h5N00001 | status=subdivided | cert=SD7_strict_coordinate_halving | children=16 | child_digest=5494a719163f26c53aeddde36f8321bf87651152474f40e7c01678b55df45b95
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00000_h2N00000_h3N00001_h5N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00000_h2N00000_h3N00001_h5N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00000_h2N00001_h3N00000_h5N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00000_h2N00001_h3N00000_h5N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00000_h2N00001_h3N00001_h5N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00000_h2N00001_h3N00001_h5N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00001_h2N00000_h3N00000_h5N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00001_h2N00000_h3N00000_h5N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00001_h2N00000_h3N00001_h5N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00001_h2N00000_h3N00001_h5N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00001_h2N00001_h3N00000_h5N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00001_h2N00001_h3N00000_h5N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00001_h2N00001_h3N00001_h5N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N00001_h2N00001_h3N00001_h5N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00000_h2N00000_h3N00000_h5N00010 | status=subdivided | cert=SD7_strict_coordinate_halving | children=16 | child_digest=30d4a604a663f6e753a025dc4ba8685068b8631a32b950d20e2a5bd48ad3df9d
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00000_h2N00000_h3N00000_h5N00011 | status=subdivided | cert=SD7_strict_coordinate_halving | children=16 | child_digest=d8e0d4e303495326e1a634a6d0e1b8be834dfddd991a1d1a4a95f132505e57a3
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00000_h2N00000_h3N00001_h5N00010 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00000_h2N00000_h3N00001_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00000_h2N00001_h3N00000_h5N00010 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00000_h2N00001_h3N00000_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00000_h2N00001_h3N00001_h5N00010 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00000_h2N00001_h3N00001_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00001_h2N00000_h3N00000_h5N00010 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00001_h2N00000_h3N00000_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00001_h2N00000_h3N00001_h5N00010 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00001_h2N00000_h3N00001_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00001_h2N00001_h3N00000_h5N00010 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00001_h2N00001_h3N00000_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00001_h2N00001_h3N00001_h5N00010 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N00001_h2N00001_h3N00001_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N00000_h2N00000_h5N00000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=5095ec823cb6c19290e6a9f621888832182b86358e5aaf957373a53d1e17b9b8
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N00000_h2N00000_h5N00001 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=2ed44ea217dd397bf7f666c01444084f1476dd9603967036083b41a1c2699323
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N00000_h2N00001_h5N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N00000_h2N00001_h5N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N00001_h2N00000_h5N00000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=fc1f4b46cb246a55598530c645b5842c7e41e38ab3f8a123f237a22e78008180
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N00001_h2N00000_h5N00001 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=434b99c8773016daf131d419ff44255d5845a5eec7d6e089f7440d65839a3df0
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N00001_h2N00001_h5N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N00001_h2N00001_h5N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N00000_h2N00000_h5N00010 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=59e5e107582f72da293b420472fe57f83d039eae2f498518fd6064486b990f2c
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N00000_h2N00000_h5N00011 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=a4235bc9bf40ed0840f49ccb5f57b95c9f91deadc5605400141a835c450dd37c
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N00000_h2N00001_h5N00010 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N00000_h2N00001_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N00001_h2N00000_h5N00010 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=6f4503cf249b20c8ddfcda50c3fb824b62f0ca4cf4fc451f01d76f9b1c3ab7ba
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N00001_h2N00000_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N00001_h2N00001_h5N00010 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N00001_h2N00001_h5N00011 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N00000_h2N00000_h5N00100 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=abb0c5c12bf9d0de69ef8c132dbd11fa38129647e77d11ecfc69bb215090ebb8
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N00000_h2N00000_h5N00101 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=952f2a51e65fd48b0a683de82e4b0749c3f1baf405490eee9e06d660044aa1f2
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N00000_h2N00001_h5N00100 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N00000_h2N00001_h5N00101 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N00001_h2N00000_h5N00100 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N00001_h2N00000_h5N00101 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N00001_h2N00001_h5N00100 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N00001_h2N00001_h5N00101 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N00000_h2N00000_h5N00110 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=e9fff1a70a9f301d41a5d3efbd10740166eb053ab6df03212a955a8f771d7a6a
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N00000_h2N00000_h5N00111 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=90396c79a2490df184201c8998357309fef4f422b4d7e00ee08cba0bbdbdd937
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N00000_h2N00001_h5N00110 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N00000_h2N00001_h5N00111 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N00001_h2N00000_h5N00110 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N00001_h2N00000_h5N00111 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N00001_h2N00001_h5N00110 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N00001_h2N00001_h5N00111 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N00000_h3N00000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=4 | child_digest=d1d3b2761673da234ac0ddabf62a08365bb1abaa7c72951544eac9e140f4603d
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N00000_h3N00001 | status=subdivided | cert=SD7_strict_coordinate_halving | children=4 | child_digest=d884eaf6a4cdd6597f2ff58afaacf2d1b4da5e8972b54b0da88038050d37532f
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N00001_h3N00000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=4 | child_digest=1421f2c29f650d77e7b1dc1d68341e2edd8ab55e70ac189456a3b869d95271a7
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N00001_h3N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0001_h3N0000__SD6__h1N00010_h3N00000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=4 | child_digest=a575e5d48e01151ffe9a4b2d409f38cf3b75076ca257667e10c3d537edae19c2
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0001_h3N0000__SD6__h1N00010_h3N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0001_h3N0000__SD6__h1N00011_h3N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0001_h3N0000__SD6__h1N00011_h3N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N00000_h3N00000_h4N00000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=8a4684e92b35ad1c67ecf90ff1156d3a68bceac57ede0afa8c7f7a9a2eda6a32
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N00000_h3N00000_h4N00001 | status=subdivided | cert=SD7_strict_coordinate_halving | children=8 | child_digest=aa49a912c5880d326c9f4cd7976b94b5726d0d22eab33664648a2e6b61d990ec
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N00000_h3N00001_h4N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N00000_h3N00001_h4N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N00001_h3N00000_h4N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N00001_h3N00000_h4N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N00001_h3N00001_h4N00000 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N00001_h3N00001_h4N00001 | status=hurwitz_empty | cert=k2_Delta4_all_bernstein_nonpositive
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0000__SD6__h5N00000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=0d34f540d0d4aa50f050bdae354f31e4c3b870abb129d2cb75b0657dc195ef9f
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0000__SD6__h5N00001 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=f542394adf5bbf335f7bf3cdc8ef2689c584c15001f2d33c15e498ef0355e290
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0001__SD6__h5N00010 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=4317b8d449aebe616a5bc6381932d1b0a12e3019a19164229a7a61d84c8b03c6
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0001__SD6__h5N00011 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=a7041bb1808de3bd99374143a5dae8941ac9645be507450992be129b6cb612c1
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0010__SD6__h5N00100 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=a57ea93cfe3afa45951f99370b292a4c936a330c6023b148d6ef4814478bba8a
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0010__SD6__h5N00101 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=7709c2188f4236c1fc270bdadfc2a35556e840ada13524fb3874b59d6f93df26
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0011__SD6__h5N00110 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=bc9a28424c6b077885c7aadf6c1b471b5a2d98abb34c234be73d9c00aa3dae0a
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0011__SD6__h5N00111 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=42b39a60afefe2c47b7dd26f5c930f530071724bf953367adb6b99854083cdcf
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0100__SD6__h5N01000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=b2bafe61ccd68ac9ad67c0896d268696ccb732e14c3900a1e12f8d119dd118fb
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0100__SD6__h5N01001 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=dfc3b52d28fd136163c065fad6ab63526837295ab1907d4eb33b2f13b4762c7e
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0101__SD6__h5N01010 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=e1e45b5d94f2351f68030f50c048cd09985d3aa869bc59458ac734eebb3c1e53
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0101__SD6__h5N01011 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=1e41d9cde58b1e7a69bdbb6a52c9ad3ea689224b69d656deed86c5f13cecd3eb
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0110__SD6__h5N01100 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=6352ac1212496113d74ca7213616066131d6c6b4a2f3250e378312d4da7ebb6b
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0110__SD6__h5N01101 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=5ceac0e0c413b635a9e62cfeb52d1be522cfb031fd6b16b8b41de61272c08302
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0111__SD6__h5N01110 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=e98c22943ca9dc22365a10a7a34ca00644c14bc086db52e7bbf5d6d41689d595
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0111__SD6__h5N01111 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=4a7cbf5b0664df1bb703da20f4009b95b018f8b8aac4716dcb1e59627f0a7ac2
+AX_2__LoStrictLoLoLo__SD1__h2N__SD2__h2N0__SD3__h2N00__SD4__h2N000__SD5__h2N0000__SD6__h2N00000 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=5db993898e165fb04b69decac059a928eab7eebe0dcc376269b1211f3b2e5684
+AX_2__LoStrictLoLoLo__SD1__h2N__SD2__h2N0__SD3__h2N00__SD4__h2N000__SD5__h2N0000__SD6__h2N00001 | status=subdivided | cert=SD7_strict_coordinate_halving | children=2 | child_digest=9e139aa77179d7855c2717d1fa0ea787540bfd96ba7fcdc9de2c546f4471ec39
+```
+
+Summary by SD6 parent:
+
+| parent | SD6 children | `S_23` selected-empty | `S_15` selected-empty | Hurwitz empty | selector-certified | open-face-certified | subdivided | SD7 children |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000` | 16 | 0 | 0 | 14 | 0 | 0 | 2 | 32 |
+| `AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001` | 16 | 0 | 0 | 14 | 0 | 0 | 2 | 32 |
+| `AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000` | 8 | 0 | 0 | 4 | 0 | 0 | 4 | 32 |
+| `AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001` | 8 | 0 | 0 | 5 | 0 | 0 | 3 | 24 |
+| `AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010` | 8 | 0 | 0 | 6 | 0 | 0 | 2 | 16 |
+| `AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011` | 8 | 0 | 0 | 6 | 0 | 0 | 2 | 16 |
+| `AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000` | 4 | 0 | 0 | 1 | 0 | 0 | 3 | 12 |
+| `AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0001_h3N0000` | 4 | 0 | 0 | 3 | 0 | 0 | 1 | 4 |
+| `AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000` | 8 | 0 | 0 | 6 | 0 | 0 | 2 | 16 |
+| `AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0000` | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |
+| `AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0001` | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |
+| `AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0010` | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |
+| `AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0011` | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |
+| `AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0100` | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |
+| `AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0101` | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |
+| `AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0110` | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |
+| `AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0111` | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |
+| `AX_2__LoStrictLoLoLo__SD1__h2N__SD2__h2N0__SD3__h2N00__SD4__h2N000__SD5__h2N0000` | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |
+| total | 98 | 0 | 0 | 59 | 0 | 0 | 39 | 220 |
+
+Surviving-row Bernstein diagnostics for the 39 subdivided SD6 children:
+
+```text
+h1N00000_h2N00000_h3N00000_h5N00000: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=230/0/13
+h1N00000_h2N00000_h3N00000_h5N00001: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=234/0/9
+h1N00000_h2N00000_h3N00000_h5N00010: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=238/0/5
+h1N00000_h2N00000_h3N00000_h5N00011: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=241/0/2
+h1N00000_h2N00000_h5N00000: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=147/0/96
+h1N00000_h2N00000_h5N00001: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=167/0/76
+h1N00001_h2N00000_h5N00000: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=224/0/19
+h1N00001_h2N00000_h5N00001: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=233/0/10
+h1N00000_h2N00000_h5N00010: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=186/0/57
+h1N00000_h2N00000_h5N00011: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=202/0/41
+h1N00001_h2N00000_h5N00010: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=240/0/3
+h1N00000_h2N00000_h5N00100: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=214/0/29
+h1N00000_h2N00000_h5N00101: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=225/0/18
+h1N00000_h2N00000_h5N00110: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=235/0/8
+h1N00000_h2N00000_h5N00111: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=241/0/2
+h1N00000_h3N00000: S_23 neg/zero/pos=0/0/72; S_15=not_applicable; k2_Delta4 neg/zero/pos=104/0/139
+h1N00000_h3N00001: S_23 neg/zero/pos=0/0/72; S_15=not_applicable; k2_Delta4 neg/zero/pos=239/0/4
+h1N00001_h3N00000: S_23 neg/zero/pos=0/0/72; S_15=not_applicable; k2_Delta4 neg/zero/pos=184/0/59
+h1N00010_h3N00000: S_23 neg/zero/pos=0/0/72; S_15=not_applicable; k2_Delta4 neg/zero/pos=238/0/5
+h2N00000_h3N00000_h4N00000: S_23 neg/zero/pos=0/0/72; S_15=not_applicable; k2_Delta4 neg/zero/pos=197/0/46
+h2N00000_h3N00000_h4N00001: S_23 neg/zero/pos=0/0/72; S_15=not_applicable; k2_Delta4 neg/zero/pos=232/0/11
+h5N00000: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=0/0/243
+h5N00001: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=0/0/243
+h5N00010: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=0/0/243
+h5N00011: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=0/0/243
+h5N00100: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=0/0/243
+h5N00101: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=0/0/243
+h5N00110: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=0/0/243
+h5N00111: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=1/0/242
+h5N01000: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=7/0/236
+h5N01001: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=26/0/217
+h5N01010: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=66/0/177
+h5N01011: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=123/0/120
+h5N01100: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=179/0/64
+h5N01101: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=218/0/25
+h5N01110: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=236/0/7
+h5N01111: S_23 neg/zero/pos=0/0/72; S_15=0/0/324; k2_Delta4 neg/zero/pos=242/0/1
+h2N00000: S_23 neg/zero/pos=0/0/72; S_15=not_applicable; k2_Delta4 neg/zero/pos=1/0/242
+h2N00001: S_23 neg/zero/pos=0/0/72; S_15=not_applicable; k2_Delta4 neg/zero/pos=148/0/95
+```
+
+These diagnostics are local certificate diagnostics only. They are not nonexistence evidence for an SPR numerator.
+
+### Selector And Open-Face Stage
+No accepted selector or open-face certificate is claimed.
+
+```text
+selector_mode_attempted: none_accepted_after_directed_rows
+normalization_b0: 1 required for any future accepted cell-constant replay
+exact_active_row_status: no completed accepted replay in required inputs
+adaptive_selector_certificates_accepted: 0
+open_face_shape_C_certificates_accepted: 0
+```
+
+This is a local certificate-format limitation only. Since every survivor is replaced by a finite restartable child list below, it is not a blocker for the declared 98-input batch.
+
+### SD7 Restart List
+For each subdivided SD6 child, every strict coordinate interval was split once at its rational midpoint. Internal split faces are assigned to the lower child.
+
+Canonical SD7 lines are newline-terminated. The aggregate digest is:
+
+```text
+new_sd7_children_expected: 220
+new_sd7_aggregate_digest_sha256: c9000b59f1748ccb5a4f1ded64d836cdb90c636a6fee7996cfaf6e460c4d34ae
+```
+
+```text
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000000_h3N000000_h5N000000 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[0,1/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000000_h3N000000_h5N000001 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[1/128,1/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000000_h3N000001_h5N000000 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[0,1/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000000_h3N000001_h5N000001 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[1/128,1/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000001_h3N000000_h5N000000 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[0,1/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000001_h3N000000_h5N000001 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[1/128,1/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000001_h3N000001_h5N000000 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[0,1/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000001_h3N000001_h5N000001 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[1/128,1/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000000_h3N000000_h5N000000 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[0,1/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000000_h3N000000_h5N000001 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[1/128,1/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000000_h3N000001_h5N000000 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[0,1/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000000_h3N000001_h5N000001 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[1/128,1/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000001_h3N000000_h5N000000 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[0,1/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000001_h3N000000_h5N000001 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[1/128,1/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000001_h3N000001_h5N000000 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[0,1/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000001_h3N000001_h5N000001 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[1/128,1/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000000_h3N000000_h5N000010 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[1/64,3/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000000_h3N000000_h5N000011 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[3/128,1/32]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000000_h3N000001_h5N000010 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[1/64,3/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000000_h3N000001_h5N000011 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[3/128,1/32]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000001_h3N000000_h5N000010 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[1/64,3/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000001_h3N000000_h5N000011 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[3/128,1/32]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000001_h3N000001_h5N000010 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[1/64,3/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000000_h2N000001_h3N000001_h5N000011 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[3/128,1/32]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000000_h3N000000_h5N000010 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[1/64,3/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000000_h3N000000_h5N000011 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[3/128,1/32]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000000_h3N000001_h5N000010 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[1/64,3/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000000_h3N000001_h5N000011 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[3/128,1/32]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000001_h3N000000_h5N000010 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[1/64,3/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000001_h3N000000_h5N000011 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[3/128,1/32]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000001_h3N000001_h5N000010 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[1/64,3/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0000__SD6__h1N000001_h2N000001_h3N000001_h5N000011 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[3/128,1/32]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000000_h3N000000_h5N000100 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[1/32,5/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000000_h3N000000_h5N000101 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[5/128,3/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000000_h3N000001_h5N000100 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[1/32,5/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000000_h3N000001_h5N000101 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[5/128,3/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000001_h3N000000_h5N000100 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[1/32,5/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000001_h3N000000_h5N000101 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[5/128,3/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000001_h3N000001_h5N000100 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[1/32,5/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000001_h3N000001_h5N000101 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[5/128,3/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000000_h3N000000_h5N000100 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[1/32,5/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000000_h3N000000_h5N000101 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[5/128,3/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000000_h3N000001_h5N000100 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[1/32,5/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000000_h3N000001_h5N000101 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[5/128,3/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000001_h3N000000_h5N000100 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[1/32,5/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000001_h3N000000_h5N000101 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[5/128,3/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000001_h3N000001_h5N000100 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[1/32,5/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000001_h3N000001_h5N000101 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[5/128,3/64]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000000_h3N000000_h5N000110 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[3/64,7/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000000_h3N000000_h5N000111 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[7/128,1/16]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000000_h3N000001_h5N000110 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[3/64,7/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000000_h3N000001_h5N000111 | h1:q=[0,1/128]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[7/128,1/16]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000001_h3N000000_h5N000110 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[3/64,7/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000001_h3N000000_h5N000111 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[7/128,1/16]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000001_h3N000001_h5N000110 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[3/64,7/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000000_h2N000001_h3N000001_h5N000111 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[7/128,1/16]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000000_h3N000000_h5N000110 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[3/64,7/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000000_h3N000000_h5N000111 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[0,1/128]; h5:q=[7/128,1/16]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000000_h3N000001_h5N000110 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[3/64,7/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000000_h3N000001_h5N000111 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h3:q=[1/128,1/64]; h5:q=[7/128,1/16]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000001_h3N000000_h5N000110 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[3/64,7/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000001_h3N000000_h5N000111 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[0,1/128]; h5:q=[7/128,1/16]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000001_h3N000001_h5N000110 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[3/64,7/128]
+AX_1235__StrictStrictStrictLoStrict__SD1__h1N_h2N_h3N_h5N__SD2__h1N0_h2N0_h3N0_h5N0__SD3__h1N00_h2N00_h3N00_h5N00__SD4__h1N000_h2N000_h3N000_h5N000__SD5__h1N0000_h2N0000_h3N0000_h5N0001__SD6__h1N000001_h2N000001_h3N000001_h5N000111 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h5:q=[7/128,1/16]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000000_h2N000000_h5N000000 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[0,1/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000000_h2N000000_h5N000001 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[1/128,1/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000000_h2N000001_h5N000000 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[0,1/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000000_h2N000001_h5N000001 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[1/128,1/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000001_h2N000000_h5N000000 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[0,1/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000001_h2N000000_h5N000001 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[1/128,1/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000001_h2N000001_h5N000000 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[0,1/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000001_h2N000001_h5N000001 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[1/128,1/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000000_h2N000000_h5N000010 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[1/64,3/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000000_h2N000000_h5N000011 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[3/128,1/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000000_h2N000001_h5N000010 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[1/64,3/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000000_h2N000001_h5N000011 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[3/128,1/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000001_h2N000000_h5N000010 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[1/64,3/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000001_h2N000000_h5N000011 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[3/128,1/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000001_h2N000001_h5N000010 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[1/64,3/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000001_h2N000001_h5N000011 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[3/128,1/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000010_h2N000000_h5N000000 | h1:q=[1/64,3/128]; h2:q=[0,1/128]; h5:q=[0,1/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000010_h2N000000_h5N000001 | h1:q=[1/64,3/128]; h2:q=[0,1/128]; h5:q=[1/128,1/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000010_h2N000001_h5N000000 | h1:q=[1/64,3/128]; h2:q=[1/128,1/64]; h5:q=[0,1/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000010_h2N000001_h5N000001 | h1:q=[1/64,3/128]; h2:q=[1/128,1/64]; h5:q=[1/128,1/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000011_h2N000000_h5N000000 | h1:q=[3/128,1/32]; h2:q=[0,1/128]; h5:q=[0,1/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000011_h2N000000_h5N000001 | h1:q=[3/128,1/32]; h2:q=[0,1/128]; h5:q=[1/128,1/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000011_h2N000001_h5N000000 | h1:q=[3/128,1/32]; h2:q=[1/128,1/64]; h5:q=[0,1/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000011_h2N000001_h5N000001 | h1:q=[3/128,1/32]; h2:q=[1/128,1/64]; h5:q=[1/128,1/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000010_h2N000000_h5N000010 | h1:q=[1/64,3/128]; h2:q=[0,1/128]; h5:q=[1/64,3/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000010_h2N000000_h5N000011 | h1:q=[1/64,3/128]; h2:q=[0,1/128]; h5:q=[3/128,1/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000010_h2N000001_h5N000010 | h1:q=[1/64,3/128]; h2:q=[1/128,1/64]; h5:q=[1/64,3/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000010_h2N000001_h5N000011 | h1:q=[1/64,3/128]; h2:q=[1/128,1/64]; h5:q=[3/128,1/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000011_h2N000000_h5N000010 | h1:q=[3/128,1/32]; h2:q=[0,1/128]; h5:q=[1/64,3/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000011_h2N000000_h5N000011 | h1:q=[3/128,1/32]; h2:q=[0,1/128]; h5:q=[3/128,1/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000011_h2N000001_h5N000010 | h1:q=[3/128,1/32]; h2:q=[1/128,1/64]; h5:q=[1/64,3/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0000__SD6__h1N000011_h2N000001_h5N000011 | h1:q=[3/128,1/32]; h2:q=[1/128,1/64]; h5:q=[3/128,1/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000000_h2N000000_h5N000100 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[1/32,5/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000000_h2N000000_h5N000101 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[5/128,3/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000000_h2N000001_h5N000100 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[1/32,5/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000000_h2N000001_h5N000101 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[5/128,3/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000000_h5N000100 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[1/32,5/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000000_h5N000101 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[5/128,3/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000001_h5N000100 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[1/32,5/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000001_h5N000101 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[5/128,3/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000000_h2N000000_h5N000110 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[3/64,7/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000000_h2N000000_h5N000111 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[7/128,1/16]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000000_h2N000001_h5N000110 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[3/64,7/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000000_h2N000001_h5N000111 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[7/128,1/16]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000000_h5N000110 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[3/64,7/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000000_h5N000111 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[7/128,1/16]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000001_h5N000110 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[3/64,7/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000001_h2N000001_h5N000111 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[7/128,1/16]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000010_h2N000000_h5N000100 | h1:q=[1/64,3/128]; h2:q=[0,1/128]; h5:q=[1/32,5/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000010_h2N000000_h5N000101 | h1:q=[1/64,3/128]; h2:q=[0,1/128]; h5:q=[5/128,3/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000010_h2N000001_h5N000100 | h1:q=[1/64,3/128]; h2:q=[1/128,1/64]; h5:q=[1/32,5/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000010_h2N000001_h5N000101 | h1:q=[1/64,3/128]; h2:q=[1/128,1/64]; h5:q=[5/128,3/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000011_h2N000000_h5N000100 | h1:q=[3/128,1/32]; h2:q=[0,1/128]; h5:q=[1/32,5/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000011_h2N000000_h5N000101 | h1:q=[3/128,1/32]; h2:q=[0,1/128]; h5:q=[5/128,3/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000011_h2N000001_h5N000100 | h1:q=[3/128,1/32]; h2:q=[1/128,1/64]; h5:q=[1/32,5/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N000__SD5__h1N0000_h2N0000_h5N0001__SD6__h1N000011_h2N000001_h5N000101 | h1:q=[3/128,1/32]; h2:q=[1/128,1/64]; h5:q=[5/128,3/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000000_h2N000000_h5N001000 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[1/16,9/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000000_h2N000000_h5N001001 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[9/128,5/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000000_h2N000001_h5N001000 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[1/16,9/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000000_h2N000001_h5N001001 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[9/128,5/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000001_h2N000000_h5N001000 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[1/16,9/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000001_h2N000000_h5N001001 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[9/128,5/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000001_h2N000001_h5N001000 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[1/16,9/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000001_h2N000001_h5N001001 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[9/128,5/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000000_h2N000000_h5N001010 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[5/64,11/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000000_h2N000000_h5N001011 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[11/128,3/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000000_h2N000001_h5N001010 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[5/64,11/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000000_h2N000001_h5N001011 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[11/128,3/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000001_h2N000000_h5N001010 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[5/64,11/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000001_h2N000000_h5N001011 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[11/128,3/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000001_h2N000001_h5N001010 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[5/64,11/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0010__SD6__h1N000001_h2N000001_h5N001011 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[11/128,3/32]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000000_h2N000000_h5N001100 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[3/32,13/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000000_h2N000000_h5N001101 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[13/128,7/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000000_h2N000001_h5N001100 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[3/32,13/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000000_h2N000001_h5N001101 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[13/128,7/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000001_h2N000000_h5N001100 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[3/32,13/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000001_h2N000000_h5N001101 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[13/128,7/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000001_h2N000001_h5N001100 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[3/32,13/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000001_h2N000001_h5N001101 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[13/128,7/64]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000000_h2N000000_h5N001110 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[7/64,15/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000000_h2N000000_h5N001111 | h1:q=[0,1/128]; h2:q=[0,1/128]; h5:q=[15/128,1/8]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000000_h2N000001_h5N001110 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[7/64,15/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000000_h2N000001_h5N001111 | h1:q=[0,1/128]; h2:q=[1/128,1/64]; h5:q=[15/128,1/8]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000001_h2N000000_h5N001110 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[7/64,15/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000001_h2N000000_h5N001111 | h1:q=[1/128,1/64]; h2:q=[0,1/128]; h5:q=[15/128,1/8]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000001_h2N000001_h5N001110 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[7/64,15/128]
+AX_125__StrictStrictLoLoStrict__SD1__h1N_h2N_h5N__SD2__h1N0_h2N0_h5N0__SD3__h1N00_h2N00_h5N00__SD4__h1N000_h2N000_h5N001__SD5__h1N0000_h2N0000_h5N0011__SD6__h1N000001_h2N000001_h5N001111 | h1:q=[1/128,1/64]; h2:q=[1/128,1/64]; h5:q=[15/128,1/8]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000000_h3N000000 | h1:q=[0,1/128]; h3:q=[0,1/128]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000000_h3N000001 | h1:q=[0,1/128]; h3:q=[1/128,1/64]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000001_h3N000000 | h1:q=[1/128,1/64]; h3:q=[0,1/128]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000001_h3N000001 | h1:q=[1/128,1/64]; h3:q=[1/128,1/64]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000000_h3N000010 | h1:q=[0,1/128]; h3:q=[1/64,3/128]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000000_h3N000011 | h1:q=[0,1/128]; h3:q=[3/128,1/32]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000001_h3N000010 | h1:q=[1/128,1/64]; h3:q=[1/64,3/128]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000001_h3N000011 | h1:q=[1/128,1/64]; h3:q=[3/128,1/32]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000010_h3N000000 | h1:q=[1/64,3/128]; h3:q=[0,1/128]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000010_h3N000001 | h1:q=[1/64,3/128]; h3:q=[1/128,1/64]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000011_h3N000000 | h1:q=[3/128,1/32]; h3:q=[0,1/128]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0000_h3N0000__SD6__h1N000011_h3N000001 | h1:q=[3/128,1/32]; h3:q=[1/128,1/64]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0001_h3N0000__SD6__h1N000100_h3N000000 | h1:q=[1/32,5/128]; h3:q=[0,1/128]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0001_h3N0000__SD6__h1N000100_h3N000001 | h1:q=[1/32,5/128]; h3:q=[1/128,1/64]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0001_h3N0000__SD6__h1N000101_h3N000000 | h1:q=[5/128,3/64]; h3:q=[0,1/128]
+AX_13__StrictLoStrictLoLo__SD1__h1N_h3N__SD2__h1N0_h3N0__SD3__h1N00_h3N00__SD4__h1N000_h3N000__SD5__h1N0001_h3N0000__SD6__h1N000101_h3N000001 | h1:q=[5/128,3/64]; h3:q=[1/128,1/64]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000000_h3N000000_h4N000000 | h2:q=[0,1/128]; h3:q=[0,1/128]; h4:q=[0,1/128]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000000_h3N000000_h4N000001 | h2:q=[0,1/128]; h3:q=[0,1/128]; h4:q=[1/128,1/64]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000000_h3N000001_h4N000000 | h2:q=[0,1/128]; h3:q=[1/128,1/64]; h4:q=[0,1/128]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000000_h3N000001_h4N000001 | h2:q=[0,1/128]; h3:q=[1/128,1/64]; h4:q=[1/128,1/64]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000001_h3N000000_h4N000000 | h2:q=[1/128,1/64]; h3:q=[0,1/128]; h4:q=[0,1/128]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000001_h3N000000_h4N000001 | h2:q=[1/128,1/64]; h3:q=[0,1/128]; h4:q=[1/128,1/64]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000001_h3N000001_h4N000000 | h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h4:q=[0,1/128]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000001_h3N000001_h4N000001 | h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h4:q=[1/128,1/64]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000000_h3N000000_h4N000010 | h2:q=[0,1/128]; h3:q=[0,1/128]; h4:q=[1/64,3/128]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000000_h3N000000_h4N000011 | h2:q=[0,1/128]; h3:q=[0,1/128]; h4:q=[3/128,1/32]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000000_h3N000001_h4N000010 | h2:q=[0,1/128]; h3:q=[1/128,1/64]; h4:q=[1/64,3/128]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000000_h3N000001_h4N000011 | h2:q=[0,1/128]; h3:q=[1/128,1/64]; h4:q=[3/128,1/32]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000001_h3N000000_h4N000010 | h2:q=[1/128,1/64]; h3:q=[0,1/128]; h4:q=[1/64,3/128]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000001_h3N000000_h4N000011 | h2:q=[1/128,1/64]; h3:q=[0,1/128]; h4:q=[3/128,1/32]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000001_h3N000001_h4N000010 | h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h4:q=[1/64,3/128]
+AX_234__LoStrictStrictStrictLo__SD1__h2N_h3N_h4N__SD2__h2N0_h3N0_h4N0__SD3__h2N00_h3N00_h4N00__SD4__h2N000_h3N000_h4N000__SD5__h2N0000_h3N0000_h4N0000__SD6__h2N000001_h3N000001_h4N000011 | h2:q=[1/128,1/64]; h3:q=[1/128,1/64]; h4:q=[3/128,1/32]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0000__SD6__h5N000000 | h5:q=[0,1/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0000__SD6__h5N000001 | h5:q=[1/128,1/64]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0000__SD6__h5N000010 | h5:q=[1/64,3/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0000__SD6__h5N000011 | h5:q=[3/128,1/32]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0001__SD6__h5N000100 | h5:q=[1/32,5/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0001__SD6__h5N000101 | h5:q=[5/128,3/64]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0001__SD6__h5N000110 | h5:q=[3/64,7/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N000__SD5__h5N0001__SD6__h5N000111 | h5:q=[7/128,1/16]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0010__SD6__h5N001000 | h5:q=[1/16,9/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0010__SD6__h5N001001 | h5:q=[9/128,5/64]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0010__SD6__h5N001010 | h5:q=[5/64,11/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0010__SD6__h5N001011 | h5:q=[11/128,3/32]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0011__SD6__h5N001100 | h5:q=[3/32,13/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0011__SD6__h5N001101 | h5:q=[13/128,7/64]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0011__SD6__h5N001110 | h5:q=[7/64,15/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N00__SD4__h5N001__SD5__h5N0011__SD6__h5N001111 | h5:q=[15/128,1/8]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0100__SD6__h5N010000 | h5:q=[1/8,17/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0100__SD6__h5N010001 | h5:q=[17/128,9/64]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0100__SD6__h5N010010 | h5:q=[9/64,19/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0100__SD6__h5N010011 | h5:q=[19/128,5/32]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0101__SD6__h5N010100 | h5:q=[5/32,21/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0101__SD6__h5N010101 | h5:q=[21/128,11/64]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0101__SD6__h5N010110 | h5:q=[11/64,23/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N010__SD5__h5N0101__SD6__h5N010111 | h5:q=[23/128,3/16]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0110__SD6__h5N011000 | h5:q=[3/16,25/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0110__SD6__h5N011001 | h5:q=[25/128,13/64]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0110__SD6__h5N011010 | h5:q=[13/64,27/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0110__SD6__h5N011011 | h5:q=[27/128,7/32]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0111__SD6__h5N011100 | h5:q=[7/32,29/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0111__SD6__h5N011101 | h5:q=[29/128,15/64]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0111__SD6__h5N011110 | h5:q=[15/64,31/128]
+AX_5__LoLoLoLoStrict__SD1__h5N__SD2__h5N0__SD3__h5N01__SD4__h5N011__SD5__h5N0111__SD6__h5N011111 | h5:q=[31/128,1/4]
+AX_2__LoStrictLoLoLo__SD1__h2N__SD2__h2N0__SD3__h2N00__SD4__h2N000__SD5__h2N0000__SD6__h2N000000 | h2:q=[0,1/128]
+AX_2__LoStrictLoLoLo__SD1__h2N__SD2__h2N0__SD3__h2N00__SD4__h2N000__SD5__h2N0000__SD6__h2N000001 | h2:q=[1/128,1/64]
+AX_2__LoStrictLoLoLo__SD1__h2N__SD2__h2N0__SD3__h2N00__SD4__h2N000__SD5__h2N0000__SD6__h2N000010 | h2:q=[1/64,3/128]
+AX_2__LoStrictLoLoLo__SD1__h2N__SD2__h2N0__SD3__h2N00__SD4__h2N000__SD5__h2N0000__SD6__h2N000011 | h2:q=[3/128,1/32]
+```
+
+### Machine-Readable Summary
+```text
+packet_id: routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd6_batch_1
+task_rank: 364
+local_chart: r=1/4 selected BND_(2,4) strict alpha-exterior
+alpha_polynomial: 256h^4+4608h^3+65696h^2+251440h-11975
+alpha_isolating_interval: (4817457/102400000,12043643/256000000)
+base_field: Q(alpha)
+extension_field: NONE
+input_source_rank: 361
+input_taxonomy_seed_sd6_children_expected: 98
+input_taxonomy_seed_sd6_children_processed: 98
+input_taxonomy_seed_sd6_digest_sha256: b2f69fbf4770a30b7a9362473e17fa69c405a3047135feb478ec3a46189490a2
+input_digest_confirmed_before_outcome_counting: 1
+S_23_selected_empty_children: 0
+S_15_selected_empty_children: 0
+S_15_applicable_children: 80
+selected_leaf_empty_children: 0
+Hurwitz_empty_children: 59
+selector_certified_children: 0
+open_face_certified_children: 0
+certified_by_fixed_selector: 0
+certified_by_rank114_selector: 0
+certified_by_cell_constant_selector: 0
+certified_by_open_face_shape_C: 0
+subdivided_children: 39
+declared_sd6_children_still_pending: 0
+new_sd7_children_expected: 220
+new_sd7_children_pending: 220
+new_sd7_aggregate_digest_sha256: c9000b59f1748ccb5a4f1ded64d836cdb90c636a6fee7996cfaf6e460c4d34ae
+selector_replay_status: no_accepted_selector_certificate
+open_face_shape_C_status: no_accepted_shape_C_certificate
+status_table_digest_sha256: 75039373785e7ae64c38463c49b2bd5ee9fa7f2c7a834f9f08cd74ed8a5fa782
+empty_status_digest_sha256: c40129206b398596df8b172a6b0104373c3935d6a1cc68a8f7a0e2ebf7dad3ea
+subdivided_status_digest_sha256: 77696e9330848f508ba2bb32152f97936f3e4312545a0a83704a1ffd5fc7756b
+local_alpha_exterior_status: open
+full_top_level_BND24_status: open
+global_46_leaf_full_certified_delta: 0
+global_uncovered_remainder: not NONE
+nonterminal_warnings: no full alpha-exterior closure; no full BND_(2,4); no global atlas; no theorem; no counterexample; no obstruction; no no-common-P5 evidence; no branch exhaustion
+```
+
+## Conclusion Mapping
+- Computation result:
+  ```text
+  DECLARED_RANK361_TAXONOMY_SEED_SD6_BATCH_PROCESSED = 98
+  S_23_SELECTED_EMPTY = 0
+  S_15_SELECTED_EMPTY = 0
+  S_15_APPLICABLE = 80
+  HURWITZ_EMPTY = 59
+  SELECTOR_CERTIFIED = 0
+  OPEN_FACE_CERTIFIED = 0
+  SUBDIVIDED = 39
+  NEW_SD7_RESTARTABLE_CHILDREN = 220
+  DECLARED_SD6_PENDING_AFTER_REPLACEMENT = 0
+  ```
+- Mathematical claim supported:
+  - This packet supports only local processing of the declared 98 rank-361 taxonomy-seed SD6 subchildren.
+  - The 59 Hurwitz-empty children are locally empty by the sufficient closed-box certificate `k2,Delta4<=0`.
+  - The 39 remaining SD6 children have no accepted selected-empty, selector, or open-face certificate in this packet and are replaced by finite restartable SD7 children.
+- Remaining proof obligations:
+  - Certify, empty, or further subdivide the 220 new SD7 children.
+  - Continue the larger strict alpha-exterior lane outside this 98-subchild batch.
+  - Full alpha-exterior closure, full `BND_(2,4)`, off-chart regions, the global atlas, theorem proof, counterexample, obstruction, no-common-`P^5` evidence, and branch exhaustion remain open.
+
+## Recommendation
+PASS_AUDIT for the declared rank-361 98 taxonomy-seed SD6 subchild batch only: every declared SD6 subchild was Hurwitz empty or replaced by a finite restartable SD7 child list with checksum data.
+
+COMPUTATION_AUDITOR_DONE output=routes/routh_bnd24_alpha_exterior_strict_taxonomy_seed_sd6_batch_1.md

@@ -1,0 +1,973 @@
+{
+  "counts": {
+    "attempted": 2000,
+    "exact_checked": 2000,
+    "exact_feasible": 0,
+    "exact_rejected": 1983,
+    "exact_singular": 17,
+    "float_rejected": 0,
+    "float_singular": 0,
+    "float_survivors": 0
+  },
+  "matrix": {
+    "dimension": 6,
+    "face_cuts": 36,
+    "rows_with_bounds": 47,
+    "total_vertex_combinations": 10737573
+  },
+  "metadata": {
+    "bounds": {
+      "include_t_upper": false,
+      "lower": "1/1000000",
+      "max_main_coeff": "20000",
+      "max_p5": "10",
+      "max_t": "1000"
+    },
+    "chunk_size": 100,
+    "classification": "local-non-terminal-exact-matrix-lp",
+    "elapsed_seconds": 3.1400935649871826,
+    "exhaustive_all_combinations": false,
+    "expected_sidecar_sha256": "07578a015afb06eb6d4607347e102612d44467ea0bbed0c05fe21505dec5cbb8",
+    "max_combos": 2000,
+    "prefilter": "none",
+    "replay_slab": [
+      "4041/8192",
+      "2068993/4194304"
+    ],
+    "scope": "limit8 transition band only",
+    "sidecar_path": "/home/gdk/guodk/RSPR/workspace/server_bundles/rspr_alpha_sd14_transition_exact_matrix_lp_bundle_20260615/inputs/core_band_transition_active_face_barrier_l8.sidecar.jsonl",
+    "sidecar_sha256": "07578a015afb06eb6d4607347e102612d44467ea0bbed0c05fe21505dec5cbb8",
+    "status": "undecided_no_candidate_found",
+    "stop_on_positive": true,
+    "stopped_on_positive": false,
+    "template": "fixed_projection",
+    "transition_slab": [
+      "4041/8192",
+      "4043/8192"
+    ],
+    "variables": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "t"
+    ],
+    "workers": 4
+  },
+  "row_table": [
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "kind": "cut",
+      "name": "cut1:line2:affine_active_lp_terminal:serial15999976:k2:(1, 1, 1, 1, 1, 1, 3)",
+      "row_id": "cut1",
+      "serial": 15999976,
+      "sidecar_line": 2,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k2"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "kind": "cut",
+      "name": "cut2:line3:affine_active_lp_terminal:serial15999976:k2:(0, 1, 1, 1, 1, 1, 3)",
+      "row_id": "cut2",
+      "serial": 15999976,
+      "sidecar_line": 3,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k2"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kind": "cut",
+      "name": "cut3:line4:affine_active_lp_terminal:serial15999976:k4:(1, 1, 1, 1, 1, 1, 0)",
+      "row_id": "cut3",
+      "serial": 15999976,
+      "sidecar_line": 4,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kind": "cut",
+      "name": "cut4:line5:affine_active_lp_terminal:serial15999976:k4:(0, 1, 1, 1, 1, 1, 0)",
+      "row_id": "cut4",
+      "serial": 15999976,
+      "sidecar_line": 5,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut5:line6:affine_active_lp_terminal:serial15999976:k3:(1, 1, 1, 1, 1, 1, 6)",
+      "row_id": "cut5",
+      "serial": 15999976,
+      "sidecar_line": 6,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k3"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut6:line7:affine_active_lp_terminal:serial15999976:k3:(0, 1, 1, 1, 1, 1, 6)",
+      "row_id": "cut6",
+      "serial": 15999976,
+      "sidecar_line": 7,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k3"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kind": "cut",
+      "name": "cut7:line8:affine_active_lp_terminal:serial15999976:k2:(1, 1, 1, 1, 1, 1, 0)",
+      "row_id": "cut7",
+      "serial": 15999976,
+      "sidecar_line": 8,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k2"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kind": "cut",
+      "name": "cut8:line9:affine_active_lp_terminal:serial15999976:k2:(0, 1, 1, 1, 1, 1, 0)",
+      "row_id": "cut8",
+      "serial": 15999976,
+      "sidecar_line": 9,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k2"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut9:line10:affine_active_lp_terminal:serial15999976:k2:(1, 1, 1, 1, 1, 1, 6)",
+      "row_id": "cut9",
+      "serial": 15999976,
+      "sidecar_line": 10,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k2"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut10:line11:affine_active_lp_terminal:serial15999976:k2:(0, 1, 1, 1, 1, 1, 6)",
+      "row_id": "cut10",
+      "serial": 15999976,
+      "sidecar_line": 11,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k2"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut11:line12:affine_active_lp_terminal:serial15999976:k1:(1, 1, 1, 1, 1, 1, 6)",
+      "row_id": "cut11",
+      "serial": 15999976,
+      "sidecar_line": 12,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k1"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut12:line13:affine_active_lp_terminal:serial15999976:k1:(0, 1, 1, 1, 1, 1, 6)",
+      "row_id": "cut12",
+      "serial": 15999976,
+      "sidecar_line": 13,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k1"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kind": "cut",
+      "name": "cut13:line14:affine_active_lp_terminal:serial15999976:k4:(1, 1, 1, 1, 1, 1, 1)",
+      "row_id": "cut13",
+      "serial": 15999976,
+      "sidecar_line": 14,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kind": "cut",
+      "name": "cut14:line15:affine_active_lp_terminal:serial15999976:k4:(0, 1, 1, 1, 1, 1, 1)",
+      "row_id": "cut14",
+      "serial": 15999976,
+      "sidecar_line": 15,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kind": "cut",
+      "name": "cut15:line16:affine_active_lp_terminal:serial15999975:k4:(1, 1, 1, 1, 1, 1, 1)",
+      "row_id": "cut15",
+      "serial": 15999975,
+      "sidecar_line": 16,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "kind": "cut",
+      "name": "cut16:line17:affine_active_lp_terminal:serial15999976:k4:(1, 1, 1, 1, 1, 0, 1)",
+      "row_id": "cut16",
+      "serial": 15999976,
+      "sidecar_line": 17,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kind": "cut",
+      "name": "cut17:line18:affine_active_lp_terminal:serial15999975:k4:(0, 1, 1, 1, 1, 1, 1)",
+      "row_id": "cut17",
+      "serial": 15999975,
+      "sidecar_line": 18,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "kind": "cut",
+      "name": "cut18:line19:affine_active_lp_terminal:serial15999976:k4:(0, 1, 1, 1, 1, 0, 1)",
+      "row_id": "cut18",
+      "serial": 15999976,
+      "sidecar_line": 19,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kind": "cut",
+      "name": "cut19:line20:affine_active_lp_terminal:serial15999972:k4:(1, 1, 1, 1, 1, 1, 1)",
+      "row_id": "cut19",
+      "serial": 15999972,
+      "sidecar_line": 20,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kind": "cut",
+      "name": "cut20:line21:affine_active_lp_terminal:serial15999976:k4:(1, 1, 0, 1, 1, 1, 1)",
+      "row_id": "cut20",
+      "serial": 15999976,
+      "sidecar_line": 21,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "kind": "cut",
+      "name": "cut21:line22:affine_active_lp_terminal:serial15999976:k4:(1, 1, 1, 1, 1, 1, 4)",
+      "row_id": "cut21",
+      "serial": 15999976,
+      "sidecar_line": 22,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "kind": "cut",
+      "name": "cut22:line23:affine_active_lp_terminal:serial15999976:k4:(0, 1, 1, 1, 1, 1, 4)",
+      "row_id": "cut22",
+      "serial": 15999976,
+      "sidecar_line": 23,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "kind": "cut",
+      "name": "cut23:line24:affine_active_lp_terminal:serial15999975:k4:(1, 1, 1, 1, 1, 1, 4)",
+      "row_id": "cut23",
+      "serial": 15999975,
+      "sidecar_line": 24,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        4
+      ],
+      "kind": "cut",
+      "name": "cut24:line25:affine_active_lp_terminal:serial15999976:k4:(1, 1, 1, 1, 1, 0, 4)",
+      "row_id": "cut24",
+      "serial": 15999976,
+      "sidecar_line": 25,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "kind": "cut",
+      "name": "cut25:line26:affine_active_lp_terminal:serial15999975:k4:(0, 1, 1, 1, 1, 1, 4)",
+      "row_id": "cut25",
+      "serial": 15999975,
+      "sidecar_line": 26,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        4
+      ],
+      "kind": "cut",
+      "name": "cut26:line27:affine_active_lp_terminal:serial15999976:k4:(0, 1, 1, 1, 1, 0, 4)",
+      "row_id": "cut26",
+      "serial": 15999976,
+      "sidecar_line": 27,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "kind": "cut",
+      "name": "cut27:line28:affine_active_lp_terminal:serial15999972:k4:(1, 1, 1, 1, 1, 1, 4)",
+      "row_id": "cut27",
+      "serial": 15999972,
+      "sidecar_line": 28,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        4
+      ],
+      "kind": "cut",
+      "name": "cut28:line29:affine_active_lp_terminal:serial15999976:k4:(1, 1, 0, 1, 1, 1, 4)",
+      "row_id": "cut28",
+      "serial": 15999976,
+      "sidecar_line": 29,
+      "slab": [
+        "4041/8192",
+        "4043/8192"
+      ],
+      "source": "affine_active_lp_terminal",
+      "vertex": "k4"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut29:line30:affine_active_replay_left_edge:serial15999969:k1:(1, 1, 0, 1, 1, 0, 6)",
+      "row_id": "cut29",
+      "serial": 15999969,
+      "sidecar_line": 30,
+      "slab": [
+        "4041/8192",
+        "2068993/4194304"
+      ],
+      "source": "affine_active_replay_left_edge",
+      "vertex": "k1"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut30:line31:affine_active_replay_left_edge:serial15999970:k1:(1, 1, 0, 1, 1, 0, 6)",
+      "row_id": "cut30",
+      "serial": 15999970,
+      "sidecar_line": 31,
+      "slab": [
+        "4041/8192",
+        "2068993/4194304"
+      ],
+      "source": "affine_active_replay_left_edge",
+      "vertex": "k1"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut31:line32:affine_active_replay_left_edge:serial15999971:k1:(1, 1, 0, 1, 1, 0, 6)",
+      "row_id": "cut31",
+      "serial": 15999971,
+      "sidecar_line": 32,
+      "slab": [
+        "4041/8192",
+        "2068993/4194304"
+      ],
+      "source": "affine_active_replay_left_edge",
+      "vertex": "k1"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut32:line33:affine_active_replay_left_edge:serial15999972:k1:(1, 1, 0, 1, 1, 0, 6)",
+      "row_id": "cut32",
+      "serial": 15999972,
+      "sidecar_line": 33,
+      "slab": [
+        "4041/8192",
+        "2068993/4194304"
+      ],
+      "source": "affine_active_replay_left_edge",
+      "vertex": "k1"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut33:line34:affine_active_replay_left_edge:serial15999973:k1:(1, 1, 0, 1, 1, 0, 6)",
+      "row_id": "cut33",
+      "serial": 15999973,
+      "sidecar_line": 34,
+      "slab": [
+        "4041/8192",
+        "2068993/4194304"
+      ],
+      "source": "affine_active_replay_left_edge",
+      "vertex": "k1"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut34:line35:affine_active_replay_left_edge:serial15999974:k1:(1, 1, 0, 1, 1, 0, 6)",
+      "row_id": "cut34",
+      "serial": 15999974,
+      "sidecar_line": 35,
+      "slab": [
+        "4041/8192",
+        "2068993/4194304"
+      ],
+      "source": "affine_active_replay_left_edge",
+      "vertex": "k1"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut35:line36:affine_active_replay_left_edge:serial15999975:k1:(1, 1, 0, 1, 1, 0, 6)",
+      "row_id": "cut35",
+      "serial": 15999975,
+      "sidecar_line": 36,
+      "slab": [
+        "4041/8192",
+        "2068993/4194304"
+      ],
+      "source": "affine_active_replay_left_edge",
+      "vertex": "k1"
+    },
+    {
+      "index": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        6
+      ],
+      "kind": "cut",
+      "name": "cut36:line37:affine_active_replay_left_edge:serial15999976:k1:(1, 1, 0, 1, 1, 0, 6)",
+      "row_id": "cut36",
+      "serial": 15999976,
+      "sidecar_line": 37,
+      "slab": [
+        "4041/8192",
+        "2068993/4194304"
+      ],
+      "source": "affine_active_replay_left_edge",
+      "vertex": "k1"
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p1_lower",
+      "row_id": "p1_lower",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p1_upper",
+      "row_id": "p1_upper",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p2_lower",
+      "row_id": "p2_lower",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p2_upper",
+      "row_id": "p2_upper",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p3_lower",
+      "row_id": "p3_lower",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p3_upper",
+      "row_id": "p3_upper",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p4_lower",
+      "row_id": "p4_lower",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p4_upper",
+      "row_id": "p4_upper",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p5_lower",
+      "row_id": "p5_lower",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "p5_upper",
+      "row_id": "p5_upper",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    },
+    {
+      "index": null,
+      "kind": "bound",
+      "name": "t_lower",
+      "row_id": "t_lower",
+      "serial": null,
+      "sidecar_line": null,
+      "slab": null,
+      "source": null,
+      "vertex": null
+    }
+  ]
+}

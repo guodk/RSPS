@@ -1,0 +1,200 @@
+\documentclass[11pt]{article}
+\usepackage{klmm}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+
+\geometry{margin=1.1in}
+
+\newtheorem*{progressstatement}{Progress statement}
+
+\begin{document}
+
+\title{Progress Note on a Fifth-Order Interval Polynomial Robust SPR Synthesis Problem}
+\author{}
+\date{June 14, 2026}
+\maketitle
+
+\begin{abstract}
+This note records the current state of work on a fifth-order interval
+polynomial robust strictly positive real synthesis problem.  Let
+\[
+K=\{a(s)=s^5+a_1s^4+a_2s^3+a_3s^2+a_4s+a_5:
+        a_i\in[a_i^-,a_i^+],\ i=1,\ldots,5\}.
+\]
+The problem is whether robust Hurwitz stability of $K$ always implies the
+existence of a single real polynomial $b(s)$, independent of $a(s)$, such that
+$b(s)/a(s)$ is strictly positive real for every $a(s)\in K$.
+
+This is not a final proof and not a final obstruction.  The note summarizes
+audited finite local evidence, distinguishes it from candidate route content,
+and lists the proof obligations that remain before any theorem-level conclusion
+can be claimed.
+\end{abstract}
+
+\section{Problem and conventions}
+
+The workspace studies the first open interval-family case beyond the low-order
+range recorded in the background material.  For $n=5$, the interval family is
+\[
+a(s)=s^5+a_1s^4+a_2s^3+a_3s^2+a_4s+a_5,\qquad
+a_i\in[a_i^-,a_i^+].
+\]
+The precise question is:
+
+\begin{quote}
+If $K$ is robustly Hurwitz stable, does there always exist a fixed real
+polynomial $b(s)$ such that $b(s)/a(s)$ is strictly positive real for every
+$a(s)\in K$?
+\end{quote}
+
+Here robust Hurwitz stability means that every polynomial in $K$ has all roots
+in the open left half-plane.  The accepted workspace reading also records the
+Kharitonov-vertex check for interval polynomials.  The phrase ``strictly
+positive real'' and the admissible degree convention for $b(s)$ follow the
+source convention labelled Definition 11.1 in the workspace background; a final
+article should replace this internal reference by a formal citation, TODO.  A
+fixed $b(s)$ means one real-coefficient polynomial that works simultaneously for
+all denominators $a(s)\in K$.
+
+\section{Current non-terminal state}
+
+At the present state there is no verified global proof, no verified
+counterexample, no verified no-common-$P^5$ obstruction, and no verified branch
+exhaustion.  The reliable progress consists of audited finite computation
+packets inside local certificate ledgers.  These packets either close their
+declared finite universes by exact certificates, or replace unresolved rows by
+smaller restartable subproblems.
+
+\begin{progressstatement}
+Within the declared finite local universes of the cited audit packets, the
+current evidence supports local closure of one closure-17 R2 q1-shard/tail
+chain and local processing of four alpha-exterior strict SD13 shards.  This is
+only finite local evidence.  It is not a proof of the original interval-family
+problem and does not close the full alpha-exterior region, global
+$BND_{(2,4)}$, off-chart regions, or the final dependency and assembly bridge.
+\end{progressstatement}
+
+\section{Audited finite evidence}
+
+\subsection{A local R2 closure-17 q1-shard/tail chain}
+
+One audited local chain concerns a closure-17 R2 q1-shard built from $140$
+\texttt{k2\_Delta4} mixed source rows.  After the initial q1 split, the carried
+set consisted of $52$ mixed residual children and $4$ frequency residual
+children.  The $52$ mixed residual children were closed by the remaining-residual
+audit.
+
+The $4$ frequency residual parents entered a frequency-tail chain.  The
+levels14 q1 tail closed $61{,}440$ leaves and carried $4{,}096$ leaves.  Three
+selected q2 high-side partition stages then each closed all $4{,}096$ side-0
+children and carried all $4{,}096$ side-1 children.  At the endpoint level, the
+selector atlas closed $4{,}044$ rows first, and a residual52 packet closed the
+remaining serials $4045,\ldots,4096$.  Thus the audited endpoint count is
+\[
+4{,}044+52=4{,}096.
+\]
+
+The supported conclusion is local: in this selected finite q1/q2 split chain,
+there is no remaining blocker in the stated universe.  The audit does not
+establish full R2 closure, global theorem closure, a counterexample, a
+no-common-$P^5$ obstruction, or branch exhaustion.
+
+\subsection{Alpha-exterior strict SD13 shards}
+
+Four alpha-exterior strict taxonomy-seed SD13 shards have been audited:
+\texttt{sd13-001} through \texttt{sd13-004}.  In each processed shard, every
+assigned SD13 row is either accepted as Hurwitz-empty by an exact
+\texttt{k2\_Delta4} certificate or replaced by canonical restartable SD14
+children.  Filter skips and floating prefilters are not empty certificates; in
+these server packets, accepted emptiness is only through exact
+\texttt{k2\_Delta4}.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Shard & Input rows & \texttt{k2\_Delta4} empty & Subdivided & New SD14 children \\
+\midrule
+\texttt{sd13-001} & $2{,}000{,}000$ & $325{,}638$ & $1{,}674{,}362$ & $26{,}789{,}792$ \\
+\texttt{sd13-002} & $2{,}000{,}000$ & $407{,}903$ & $1{,}592{,}097$ & $25{,}473{,}552$ \\
+\texttt{sd13-003} & $2{,}000{,}000$ & $604{,}444$ & $1{,}395{,}556$ & $22{,}328{,}896$ \\
+\texttt{sd13-004} & $2{,}000{,}000$ & $386{,}157$ & $1{,}613{,}843$ & $17{,}238{,}456$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The first three shards are in the family
+\texttt{AX\_1235\_\_StrictStrictStrictLoStrict}; each subdivided row produces
+$16$ SD14 children.  The fourth shard has mixed arity.  Its subdivided rows
+split as $540{,}964$ \texttt{AX\_1235} rows with $16$ children each and
+$1{,}072{,}879$ \texttt{AX\_125} rows with $8$ children each, giving
+\[
+540{,}964\cdot 16+1{,}072{,}879\cdot 8=17{,}238{,}456.
+\]
+
+These four packets are local and non-terminal.  They do not process the SD14
+children they generate, do not process \texttt{sd13-005} or
+\texttt{sd13-006}, and do not close full alpha-exterior coverage, global
+$BND_{(2,4)}$, off-chart regions, the theorem proof, dependency bridges, final
+assembly, or branch exhaustion.
+
+\section{Candidate route content}
+
+The current candidate route is a finite certificate-atlas strategy.  In selected
+local regions, the route seeks exact certificates; rows that are not certified
+are not treated as failures or counterexamples, but are replaced by finer
+restartable children.  The local R2 chain above removes the old high-side
+frequency-tail blocker only inside its declared finite scope.  It does not
+authorize broader R2 or theorem-level conclusions.
+
+After this local R2 update, the main unresolved finite computation stream is
+the alpha-exterior strict shard flow.  Other finite ledgers, including non-R2
+residual ledgers, possible 100x threshold or new-selector work, tail-lower
+selector or lift work, and the later dependency/assembly bridge, remain
+separate obligations.  This is route content only; it has not been converted
+into a verified proof of the original problem.
+
+\section{Remaining proof obligations}
+
+The immediate finite computation obligations are to process
+\texttt{sd13-005} and \texttt{sd13-006}.  The prepared \texttt{sd13-005} server
+bundle targets global SD13 rows $8{,}000{,}001,\ldots,10{,}000{,}000$, with
+$2{,}000{,}000$ rows in family
+\texttt{AX\_125\_\_StrictStrictLoLoStrict}; any returned result still needs a
+fresh audit before it can be used as evidence.
+
+The four completed SD13 shards have also generated large SD14 restart ledgers.
+Those SD14 children are not certificates.  They must be processed, audited, and
+integrated with the other finite ledgers before they can support a proof-level
+assembly.
+
+Finally, all local evidence still needs a dependency and final assembly bridge.
+Such a bridge must specify which finite ledgers cover which Routh-atlas regions,
+how any remaining $BND_{(2,4)}$ and off-chart obligations are handled, how local
+selector or Hurwitz-empty certificates translate back to the original fixed
+numerator question, and how the accepted definitions and boundary conventions
+are preserved.  Final proof-level verification remains missing.
+
+\section{Conclusion}
+
+The reliable progress so far is finite and local: one R2 closure-17
+q1-shard/tail chain has been locally closed in its declared universe, and four
+alpha-exterior strict SD13 shards have been locally processed by exact
+\texttt{k2\_Delta4} emptiness certificates plus restartable SD14 replacement.
+This substantially organizes the remaining computation, but the original
+fifth-order interval polynomial robust SPR problem remains unresolved in the
+current workspace state.
+
+There is still no final proof, no final counterexample or obstruction, no full
+alpha-exterior closure, no global $BND_{(2,4)}$ closure, no off-chart closure,
+and no branch-exhaustion result.
+
+\paragraph{Evidence note.}
+This progress note is grounded in the problem contract, the current status
+ledger, the branch synthesis after local R2 closure, the four SD13 shard audit
+packets, and the R2 closure-17, frequency-tail, and $4{,}096$ endpoint
+integration audit summaries.  These are internal evidence records, not external
+literature citations.
+
+\end{document}

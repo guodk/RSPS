@@ -1,0 +1,312 @@
+\documentclass[11pt]{article}
+\usepackage{klmm}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+
+\geometry{margin=1.1in}
+\raggedbottom
+
+\theoremstyle{definition}
+\newtheorem*{progressstatement}{Progress statement}
+
+\begin{document}
+
+\title{A Beginner-Friendly Progress Note on a Fifth-Order Robust SPR Problem}
+\author{}
+\date{June 14, 2026}
+\maketitle
+
+\begin{abstract}
+This note explains the current non-terminal state of a proof attempt for a
+fifth-order interval-polynomial robust strictly positive real synthesis
+problem.  The interval family is
+\[
+K=\{a(s)=s^5+a_1s^4+a_2s^3+a_3s^2+a_4s+a_5:
+        a_i\in[a_i^-,a_i^+],\ i=1,\ldots,5\}.
+\]
+The question is whether robust Hurwitz stability of $K$ always implies the
+existence of one fixed real polynomial $b(s)$, independent of $a(s)$, such
+that $b(s)/a(s)$ is strictly positive real for every $a(s)\in K$.
+
+This is not a final proof and not a final obstruction.  It is a progress note:
+it explains the problem, the meaning of the current finite computations, the
+audited local evidence, and the remaining mathematical obligations.
+\end{abstract}
+
+\section{Motivation and Problem Statement}
+
+A monic interval polynomial family is a set of polynomials whose coefficients
+are allowed to vary independently in prescribed real intervals.  In degree
+five, the family studied here is
+\[
+a(s)=s^5+a_1s^4+a_2s^3+a_3s^2+a_4s+a_5,
+\qquad a_i\in[a_i^-,a_i^+].
+\]
+Each choice of the five coefficients gives one polynomial in the family.
+
+A polynomial is Hurwitz stable if all of its roots lie in the open left half
+of the complex plane.  The interval family $K$ is robustly Hurwitz stable if
+every polynomial in $K$ is Hurwitz stable.  For interval polynomials, the
+accepted workspace reading records the usual Kharitonov-vertex reduction:
+robust Hurwitz stability can be checked on the four Kharitonov vertex
+polynomials.
+
+A transfer function is strictly positive real, abbreviated SPR, under the
+source convention used in the workspace, if it satisfies the corresponding
+strict positive-real condition, including the required positivity on the
+imaginary axis and the accompanying stability and degree conventions.  The
+precise convention is the one labeled Definition 11.1 in the source chapter;
+a final article should replace this internal reference by a formal citation,
+TODO.
+
+The word fixed in this problem is important.  The numerator polynomial
+$b(s)$ must be one real polynomial that works for all denominators
+$a(s)\in K$.  It may not depend on the particular coefficient choice inside
+the interval box.
+
+The exact question is:
+
+\begin{quote}
+Let
+\[
+K=\{a(s)=s^5+a_1s^4+a_2s^3+a_3s^2+a_4s+a_5:
+        a_i\in[a_i^-,a_i^+],\ i=1,\ldots,5\}
+\]
+be a robustly Hurwitz stable interval polynomial family.  Does there always
+exist a fixed real polynomial $b(s)$ such that $b(s)/a(s)$ is strictly
+positive real for every $a(s)\in K$?
+\end{quote}
+
+The background material records a positive low-order result for stable
+interval polynomial families of degree at most four.  The workspace is
+studying the first open case, namely degree five.
+
+\section{Why Finite Local Computations Appear}
+
+The original problem is continuous: the coefficients range over intervals,
+and the SPR condition involves inequalities.  A common way to attack such a
+problem is to divide the relevant parameter region into many smaller boxes,
+also called cells.  On a small box, one tries to prove the needed inequalities
+by an exact certificate.
+
+In this note, a certificate means a reproducible exact computation that proves
+a local statement on one finite box or on one finite family of boxes.  The
+important point is that the accepted empty certificates in the SD13 packets
+below come only from exact \texttt{k2\_Delta4} checks.  A floating-point
+filter can decide which rows are worth checking, but a filter skip is not an
+empty certificate.
+
+If a box is not certified, it is not counted as a proof failure and it is not
+counted as a counterexample.  Instead, the box is subdivided into smaller
+children.  These children are restartable: they are recorded so that later
+computations can continue from exactly the smaller boxes that remain.
+
+This is why the current output contains large tables of finite counts.  The
+numbers do not by themselves prove the original theorem.  They say which
+finite local boxes have been certified and which boxes have been replaced by
+smaller pending boxes.
+
+\section{A Short Guide to the Labels}
+
+The labels in the current computation are internal names for parts of a finite
+certificate atlas.  They are useful for organizing the work, but they should
+not be read as theorem names.
+
+The symbol $BND_{(2,4)}$ refers to one selected boundary chart in the current
+Routh-type atlas.  The computations discussed here are local to this chart or
+to subregions of it; they do not close the whole atlas.
+
+The label R2 names one local residual lane inside the atlas.  The current R2
+evidence concerns a closure-17 q1-shard and a particular tail chain descended
+from it.  It does not prove full R2 closure.
+
+The phrase alpha-exterior refers to a local region described relative to an
+auxiliary boundary value called $\alpha$.  For the present note, it is enough
+to know that alpha-exterior shards are finite pieces of one local chart, not
+the whole fifth-order problem.
+
+The names SD13 and SD14 record subdivision depth.  An SD13 row is one finite
+cell at subdivision level 13.  If an SD13 row is not certified, it may be split
+into SD14 children, which are smaller cells at subdivision level 14.  Producing
+SD14 children is a way to keep the computation restartable; it is not a proof
+that those children are solved.
+
+Finally, \texttt{k2\_Delta4} names the exact Hurwitz-empty certificate used in
+the SD13 packets listed below.  In this context, ``empty'' is local: it means
+empty for the audited local condition and finite box.  It does not mean that
+the original interval family is empty, and it does not prove the global SPR
+statement.
+
+\section{Current Non-Terminal State}
+
+There is currently no verified global proof of the fifth-order statement.
+There is also no verified counterexample, no verified no-common-$P^5$
+obstruction, and no verified branch exhaustion.
+
+\begin{progressstatement}
+The audited progress consists of finite local evidence.  One selected local
+R2 closure-17 q1-shard/tail chain has been closed within its declared finite
+scope.  Four alpha-exterior strict SD13 shards have been processed so that
+each input SD13 row is either accepted by an exact local
+\texttt{k2\_Delta4} Hurwitz-empty certificate or replaced by restartable SD14
+children.  These facts are useful progress, but they are not a final theorem
+proof and not a final obstruction.
+\end{progressstatement}
+
+\section{Audited Local Evidence}
+
+\subsection{The Local R2 Closure-17 Chain}
+
+The R2 audit concerns a finite chain beginning with $140$
+\texttt{k2\_Delta4} mixed source rows in a closure-17 q1-shard.  After the
+initial q1 split, the carried residual set consisted of $52$ mixed residual
+children and $4$ frequency residual children.
+
+The $52$ mixed residual children were closed by a remaining-residual audit.
+The $4$ frequency residual parents then entered a frequency-tail chain.  At
+one stage, the levels14 q1 tail closed $61{,}440$ leaves and carried
+$4{,}096$ leaves.  Three selected q2 high-side partition stages then closed
+the side-0 child for all $4{,}096$ carried parents and carried the side-1
+child for all $4{,}096$ parents.
+
+At the endpoint, a selector atlas closed $4{,}044$ rows first.  A residual52
+packet then closed the remaining serials $4045,\ldots,4096$.  Thus the
+audited endpoint count is
+\[
+4{,}044+52=4{,}096.
+\]
+
+This closes the declared local R2 chain only.  It is not full R2 closure and
+does not by itself imply a theorem-level conclusion.
+
+\subsection{The Four Audited SD13 Shards}
+
+Four alpha-exterior strict SD13 shards have audited outcomes:
+\texttt{sd13-001}, \texttt{sd13-002}, \texttt{sd13-003}, and
+\texttt{sd13-004}.  In each row of the following table, the input rows are the
+finite SD13 cells assigned to that shard.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Shard & Input rows & \texttt{k2\_Delta4} empty & Subdivided
+      & New SD14 children \\
+\midrule
+\texttt{sd13-001} & $2{,}000{,}000$ & $325{,}638$
+  & $1{,}674{,}362$ & $26{,}789{,}792$ \\
+\texttt{sd13-002} & $2{,}000{,}000$ & $407{,}903$
+  & $1{,}592{,}097$ & $25{,}473{,}552$ \\
+\texttt{sd13-003} & $2{,}000{,}000$ & $604{,}444$
+  & $1{,}395{,}556$ & $22{,}328{,}896$ \\
+\texttt{sd13-004} & $2{,}000{,}000$ & $386{,}157$
+  & $1{,}613{,}843$ & $17{,}238{,}456$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{How to Read the Table of Numbers}
+
+Each line of the table accounts for one finite shard, not for the original
+continuous problem.
+
+The input row count is the number of SD13 cells assigned to that shard.  For
+each of the four processed shards, this number is $2{,}000{,}000$.
+
+The \texttt{k2\_Delta4} empty column counts rows accepted by the exact local
+Hurwitz-empty certificate.  These are the only accepted empty certificates in
+these SD13 server packets.  In particular, filter skips are not empty
+certificates.
+
+The subdivided column counts rows that were not certified empty.  These rows
+were not declared false, and they were not declared counterexamples.  They were
+split into smaller SD14 children.
+
+The new SD14 children column counts the smaller pending cells generated by
+that subdivision.  These children still have to be processed and audited before
+they can support any larger proof assembly.
+
+For \texttt{sd13-001}, \texttt{sd13-002}, and \texttt{sd13-003}, every
+subdivided row produces $16$ SD14 children.  The fourth shard has mixed arity:
+$540{,}964$ subdivided \texttt{AX\_1235} rows produce $16$ children each, and
+$1{,}072{,}879$ subdivided \texttt{AX\_125} rows produce $8$ children each.
+The checked arithmetic is
+\[
+540{,}964\cdot 16+1{,}072{,}879\cdot 8=17{,}238{,}456.
+\]
+
+\section{Candidate Route Content}
+
+The current candidate route is a finite certificate-atlas strategy.  The
+strategy tries to cover local regions by exact certificates.  When a local
+certificate is not available, the strategy replaces the cell by smaller
+restartable children.
+
+The local R2 chain above removes one old finite tail blocker inside its
+declared scope.  It does not authorize a global R2 conclusion.  The SD13
+packets above advance the alpha-exterior strict stream by processing four
+large finite shards.  They do not process the SD14 children that they generate.
+
+This route content is useful evidence about how the proof attempt can continue.
+It is not a verified proof artifact for the original theorem.
+
+\section{What This Proves and What It Does Not Prove}
+
+The audited packets establish finite local facts.  For the stated local R2
+chain, the recorded endpoint universe of $4{,}096$ rows is closed by the
+audited two-stage selector evidence.  For the four stated SD13 shards, every
+input SD13 row is either certified locally empty by exact \texttt{k2\_Delta4}
+or replaced by recorded SD14 children.
+
+These audited facts do not prove the original fifth-order robust SPR
+statement.  They do not give a final proof, a final counterexample, a final
+no-common-$P^5$ obstruction, full alpha-exterior closure, global
+$BND_{(2,4)}$ closure, off-chart closure, theorem proof, dependency-bridge
+closure, final assembly, or branch exhaustion.
+
+The distinction is essential.  Local closure says that a declared finite
+subproblem has been accounted for.  A theorem proof would still have to show
+that all required local ledgers cover the original interval-family problem and
+that the fixed-numerator SPR conclusion follows under the accepted definitions.
+
+\section{Remaining Work}
+
+The next finite computation obligations include processing
+\texttt{sd13-005} and \texttt{sd13-006}.  Their returned results, if any,
+would still need fresh audit before being used as evidence.
+
+The SD14 children generated from the audited SD13 shards also remain to be
+processed.  The table above records many SD14 children, but those children are
+pending restart cells, not certificates.
+
+Other finite ledgers must still be integrated.  The current note does not
+claim that all R2, non-R2, $BND_{(2,4)}$, alpha-exterior, or off-chart regions
+are closed.
+
+Finally, a dependency and final assembly bridge is missing.  Such a bridge
+would have to explain how the local certificate ledgers cover the relevant
+parameter regions, how the accepted boundary conventions are preserved, and
+how the local inequalities imply the original fixed-numerator SPR statement.
+Final proof-level verification remains missing.
+
+\section{Conclusion}
+
+The current workspace has made audited finite local progress.  The local
+R2 closure-17 q1-shard/tail chain is closed in its declared finite scope, and
+four alpha-exterior strict SD13 shards have been processed into exact local
+empty certificates plus restartable SD14 children.
+
+The original fifth-order interval-polynomial robust SPR problem remains
+unresolved in the current state.  The next work is mathematical and
+computational: finish the remaining SD13 shards, process the generated SD14
+children, integrate the other finite ledgers, build the dependency and final
+assembly bridge, and obtain final proof-level verification.
+
+\paragraph{Grounding note.}
+This progress note is grounded in the problem statement, the current status
+ledger, the post-R2 route synthesis, the four SD13 shard audit packets, and
+the R2 closure-17, frequency-tail, and $4{,}096$ endpoint integration audits.
+These are internal evidence records, not external literature citations.
+
+\end{document}
